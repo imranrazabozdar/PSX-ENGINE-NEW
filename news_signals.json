@@ -1,24 +1,133 @@
 {
-  "as_of": "2026-10-13T11:15:23.370577+00:00",
+  "as_of": "2026-12-10T19:00:48.920755+00:00",
   "source": "news_raw_24h.json",
   "model": "local-financial-rule-engine-v1",
   "api_required": false,
   "signals": {
+    "CPHL": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "CPHL Stock Discussion and Investor Sentiment - Citi Pharma Ltd - Investify",
+        "CPHL Share Price Today - Citi Pharma Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GS2dpUHpGSlk3c3ppdDlWTUpHdHlNN19KYm1TTTJWeFJvUG13anFGNFpWeWpJLUh2QXFjWDhWSmJia3JkMkxZN29BcFppSUh4Slk4ZlJRM1lEOGdN?oc=5",
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNUENCWV9ndkJSSlRjUTlSLXZncW1XRi1Wd0dPczFSWFI5eHJQbmdmdXE2V2xJZDE1dEFReWI1bjEyN1o4SktZeWN1aWl6cGZWcDRoTTh3?oc=5"
+      ]
+    },
     "ENGROH": {
-      "score": 55.6,
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "ENGROH Share Price Today - Engro Holdings Ltd - Investify",
+        "ENGROH Stock Discussion and Investor Sentiment - Engro Holdings Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EUzdyY2NGcTFXMkJQYVEyVS1qTzk2VlpuXzFYdXFENG80WWxRblR0bUtLQU9fTjJYLXRwMDJ5ZTVDRldfTWROTVVaVmk5SkN4N3dWemZZbUI?oc=5",
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVllTYUJVNUo3cGFoVEd3NU1QY1VYbkh2WGxIV2FObkk1dlJDU0p1bENKRk5rZnh2SnJubTRhZWRFcDlOUkloNllKYjVBTXQ3U3F4SXBBcU9EX1lSeTh3?oc=5"
+      ]
+    },
+    "FABL": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "Inverex Xio Fleet Financing via Faysal Bank - Auto Power",
+        "Faysal Bank board meeting on Budget 2027 remains in progress - Investify",
+        "FABL Share Price Today - Faysal Bank Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OVjFIRFFwOHNEVjAyeldCQmxDTmQwS3ZlcG5sVDhfOENld3A2MTRMZ2pRRUh6T0lMZTQxMk82M2ptekdtZ1JUUnFxU3R5dWZRWURQLUxiam5KQWsyQ1dGVFJLM1lyUUgwUzRpS3gyTW5sbHM?oc=5",
+        "https://news.google.com/rss/articles/CBMiakFVX3lxTE11UUcycVJoemJiOEJxNm1BandWMS1WXzBYZWs3NVRjSHN3YktTQjRmRDZVN09qLWdWM1VEN0VXQk9rWGIwQnljRnNsdmlfay1mb1NEbF90TXB4Sk9iUm1rYzhnVDR4V2dHQnc?oc=5",
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVExZR3k1WmpWZGVZZ0lCZnEweWdwZ2tzWkQxNWtfaDVqc3l3RzBXc2RaTVFPVHQ5YWFNVU1mNmhMSVQyZHpsZ2NWTWtGVW01S3dvTDRB?oc=5"
+      ]
+    },
+    "FCL": {
+      "score": 55.2,
       "direction": "neutral",
       "materiality": "normal",
       "confidence": "medium",
       "summary": "Mixed or insufficient financial evidence; treated as neutral.",
       "headlines": [
-        "Engro Holdings reports buyback of 742,601 shares - Investify",
-        "ENGROH Share Price Today - Engro Holdings Ltd - Investify",
-        "ENGROH Company Announcements - Engro Holdings Ltd - Investify"
+        "Fast Cables Expands Solar Capacity to 4.2MW, Reduces Dependence on Grid Electricity - Energy Update",
+        "Fast Cables discloses solar capacity expansion from 3.1 MW to 4.2 MW - UrduPoint",
+        "Fast Cables expands solar power capacity to 4.2MW in push to reduce energy costs - Profit by Pakistan Today",
+        "Fast Cables expands solar power capacity to 4.2MW in push to reduce energy costs - Investify",
+        "Fast Cables commissions additional 1.1MW solar system at Lahore plant - Investify",
+        "Fast Cables commissions additional 1.1MW solar system at Lahore plant - Mettis Global",
+        "Fast Cables raises solar capacity to 4.2 MW, cuts grid dependence - Investify",
+        "Fast Cables raises solar capacity to 4.2 MW, cuts grid dependence - Business Recorder"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zeklOUHFIQlFmQVVDVklyd2FPVnN3aHp1emh3X2JxYWh5MENEbkl0eWJnZVhDWGpDekdmOUZQVlU4RVRxSjA5NGc4Uzk1Y01HdEUwNzR3a1hBcVFBTFNXakIxaGtzZklFOFJONA?oc=5",
-        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EUzdyY2NGcTFXMkJQYVEyVS1qTzk2VlpuXzFYdXFENG80WWxRblR0bUtLQU9fTjJYLXRwMDJ5ZTVDRldfTWROTVVaVmk5SkN4N3dWemZZbUI?oc=5",
-        "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HNF9HWlBBbjZFSFRIZElIU1VsUnZqOVFzaFVKc2Y3OWhFU1E5Umo0WFdCb0N1cGdJWjdRLU1ZaUlIOG13emFnNEt0WGVjU05pVkZyMHBScVc5UTVfNFU5QzgyTQ?oc=5"
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2MtbmlIaEVBUzFiZVdCWGRqb1JTVjczNjVUejIyU3k5MlBJeklKMnpRWVhlRFk2WDU2MmYyTUVWVHpwNE5nZTRJRm52bUFRajhCM3B4U0hEX19QMnpJN2dLZnBUMmFXZHhWMlo0QlBNN0lkTnRaM1VkQnp3bDZqcUE0dF96aUE0bFNGSDk4dDlSVFdhaXRkaGh6Z0pseFpMT0FvX3hteVFfaWY5cHlDMjY4cndGdw?oc=5",
+        "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVzFBaUFoUkJnWjQ1NUhLQXBlSFl6UHZlUE93LWxUUDVPRE9YWFA5MTBVNTh3ZmFqcS0tZWZOa2R2UHZFa2QwN0QzZ0I4ZlA1ZmpJOC1DLVpsdEptekJGTm9yOTFYQ2JUc1ZkekVmOTJJUWdjalR4c2dzVjF3SThOenk0MHF1bndCdXFvWEs0RzBZX01NZjhOdUV3?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG82dUIwUkZqdGlwbDhkSHFHMl9DMy02UWNqX1F5dXExSUhob2ZGaElMSlp2Q05vMXZWLWxoSzVILXZBdkxONTAwSW80aDVfbTRkV2dkcnZObXBmY19POVhxTlM3Y05KY1ZJaEVsNTdyaVpGY0loRnFIanlISTA3ZE12TEprdmhLNGt4QmhxNUdvcnoyMHdhMUdhc3VpaHh0Qkk4M0NEWjFMRzlDcHNDQWlnUmQzX2dlZXc5U0g3bi0xSjhX?oc=5",
+        "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1pEMkJiX1ZYbE92STR5Y2FlWlNfZGRpMW9oMUpWRTAzdDZPa2szZGhFQXlBQXRUR3dFbmNZWWxsMW0xbTFkTFNBczdua3Jxd2I3bHdMVTQ4ZVBPUTBHZmNoc2lMOVVhT3JXOVpUYkQtZkVqUFFtT2pZZXVNLWUtZ2hyd0gxTjdxRHg3Rnk1ekh1SFVYLUl0TmFpSHphaUp1OWR5d19yUkNmbnJXaXpaOTVhVWhnMXl5VDNBc0wtSEo?oc=5",
+        "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd01wVTQ5YWtIeFZNN3VpN05mVUk3MEFsRV9UaDFrNTVGV1BSclFRRzVjTTVsQ1pqTkFCdGZBYVU4OTBkNkhhUUFZdENoUVFTWklLaTRDS0MtQ1NlN040UU9GdnFqZ1lQVFV4S3F5Zlhralh0SEhIa25qOG5HbWxPaV9lWWcyMDVMWDZla1RfenZMSG9Ub0p2Zkl5eFdUNVQ5cFJZVFlPWUdQV2dZT2pmYjF3?oc=5",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcVlSRXY4YUxoZmVNMVpoakdIQ3lwNXVkNVdZMDBfQmJfZXdjOU9VLUUza3ZHNzl5M2JOOHVxQmZuWklCeGNmQnZnaUJJWDJWeGhnUzA1UF81QWVpSnZoM3NPYnFpTEZSZ05OZFAzcGhibWpuN0dWa2E1aGYxNHJGSEp4a0hDTlIxWElJRHpSaEdMMHE5SjdieHVOc0I0RXlOaVE?oc=5",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdlBoaE5DS0tBT0RSbWxLakN3alBxZHNUOWduMEV2MS1KM2NvN0Y2QWhZQV9FSm1fd3RhY3kwZDUzbHM0QXRnY3h3d1JVSlo3eFB3dHVJY1FoZktrdkNkbWdPYmV4VVZINmxhOS1jeG5qcEJxNF9VZGxLOEd1YTNJazNXendabGhXR3I5RkN0RWYxLW1QWVdvNmxyd2gxcHNwRnRfQVRaRmRsTE0?oc=5",
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQW90RERPSmpRUWY1ZFIxVnN1RnhucnhhUmlsTHQ1dXVHVUlyanNrSk1vSVdQeVo1RDRqQ0Z1dWd1RUJqX3J1SzZQRWhwUkRr0gFWQVVfeXFMUGdYUl9SUWpwVElnRUpCZzNoNDEydDQ1aDBWSGljNjAyWDV3YmI0eHNGeXlFTlgyVTBBNXZ4eVFtT0hOcDVablkzaS01Ym5leUJvajFhZVE?oc=5"
+      ]
+    },
+    "FFC": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "FFC Stock Discussion and Investor Sentiment - Fauji Fertilizer Company Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtYllzZnRKUG9kQ0huUmd2c2oybi15T0tOeDV4REZrWk1ibHBsZmt4ckQtejJadVZQQXhjS0hGSW1tX0tKVmtIWnoycWFQSmJJTTBwM3lJWEgyMzg?oc=5"
+      ]
+    },
+    "FFL": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "Fauji Foods Ltd Stock Price Today | FAUJ/PKR Live Chart & News - Traders Union"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nM01RcE9KWmFOV2FlaHBoZ2Zyc1BEY1BzV3pTQXdNV2xQZGgtVXAteTl5Z3VTbmh5OVAzbGVCMHFpdk9SUUN5ZURpTjlHSkY0T1oxZW5FQ0dhVlNJSUw0aw?oc=5"
+      ]
+    },
+    "GAL": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "GAL Share Price Today - Ghandhara Automobiles Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhUGdERGNJSnRSU0Z6d2U4ZGVPemlXQk00SWkzdEpLUGs2LWNVOHNWanNaSUhnclRvekZyeUluOVpzeVlXSkVxSU9lY1hIMzZBelg0NA?oc=5"
+      ]
+    },
+    "GHNI": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "GHNI Company Announcements - Ghandhara Industries Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5USWdZVlkyWHB5MmxGei1BVFlUWTNHMmpLSVkxV3h6N2RDWFg4LUE2VWUwSFZpY1diZ0J0MlRKOXNqTTRSaDRlTjU4WlVNcVB4cU0xa3pyMDE5dTRRQlNjUw?oc=5"
       ]
     },
     "HUBC": {
@@ -28,10 +137,10 @@
       "confidence": "low",
       "summary": "Mixed or insufficient financial evidence; treated as neutral.",
       "headlines": [
-        "HUBC Share Price Today - Hub Power Company Ltd - Investify"
+        "HUBC Stock Discussion and Investor Sentiment - Hub Power Company Ltd - Investify"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54TnFRbWhDV056UFg5OWh0NUNVZXQxTkI4QTl1SFBOMTZUY0E2QXNzNEZpd1BuQnVveTZ5U2YxaEsxVnFqZnAxTDdEQW12U2ZEYVNwekNB?oc=5"
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZTB3YTVxb1drNVJUYUlOb19QaE9ocUg5OXR5Tk1zWnVlZzJBcVV5VHhxMzhGT2lQNTRaSkUxRVplZC1hNlhZMnZVWDFQM2tJRXJ1bmtnSjlCSUpP?oc=5"
       ]
     },
     "KEL": {
@@ -41,10 +150,25 @@
       "confidence": "low",
       "summary": "Mixed or insufficient financial evidence; treated as neutral.",
       "headlines": [
-        "K-Electric Announces 10-Hour Power Outage in Karachi: Check Affected Areas - TechJuice"
+        "Power cuts hit Karachi businesses as senator questions K-electric - 24 News HD"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVNsdGUxX2hjd04yTTB6QXJBYW9RM1Z2N0wyVVVJUkI0NFh2UDB3cDNQX0J4VUhuMDVEWXE5WDdXcV94YU4ySENXbV9Ob0d6cUxZcjRJQ0QyUGVIWk1LaTZsZVM0Q19OaHJBLURuVUNwd0N0OEo3dmRhM2UyM3hkMkp0d3R0LTFNR3NqbUwyV2pmbF90ekpxR1dfa1ZQSFlx?oc=5"
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcUNkYk82UkdKajV2WXY3bnZJWTdURTJZUWM1Y29xVmNSWHZxdG01djBlbnhGZHNFMHZJamRyellHUUZ3aDlVRi13X3R5ZFNtYzJXVmhidmlxVDhPOERXRTBFWDBRcmpHbENfVGxEUzUyNGFKTFV2MEM4dHlpRExYWHFPTzdKVXdlMVgyV2p3YnZsU2t2RW9NX3lqRHk2OUE?oc=5"
+      ]
+    },
+    "LUCK": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "LUCK Stock Discussion and Investor Sentiment - Lucky Cement Ltd - Investify",
+        "LUCK Technical Analysis - Lucky Cement Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVGNKWXZNLUYtTW1ZYkhfbEo1SDlaV0RCbnNwZ09oR0ZzeHVVUE1ielNNMVVTbUstUjhEc3FydmhNTU56akZmWnE2MUZTTUlxRkVWamkxLVVHY3lL?oc=5",
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZUU1JbXhLOEVGMzJ3TVB6YzJRcGttcWk1TXZtMDl4dXZqcWRKRDdraWpldXJiVVg4MXRockJuMG91eERjZzMyczdsRUNtOEhYOTdhblNUUlplTjJu?oc=5"
       ]
     },
     "MEBL": {
@@ -54,10 +178,154 @@
       "confidence": "low",
       "summary": "Mixed or insufficient financial evidence; treated as neutral.",
       "headlines": [
-        "Meezan Bank Announces App Downtime on First Day of Ramadan - TechJuice"
+        "MEBL Technical Analysis - Meezan Bank Ltd - Investify"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNjNKV3hadDQ2U1B6NUZTaF9HQWtZSWZObnZMc1I5ejYtWU15R3hGeXhnT3cydjhUWWRkMGl0UFhlNnh0RU85ak10aVQwTnVUZG5XSkRoYlBQQUhyWmw4QnhadWdiaFNnQVRHMTl4UXFVbzZONzNnd1Z4RmM2STZHVTgxNzBDR0huOVY2Mg?oc=5"
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZN0tIQXVLSEMtOTlBX3QyS3ExM25vWlRZdTMyWTVUVVJhTmFpTmhIRHBZSWNqU1M3akRncHBuOGxTd0l1dWdCaVl4aHhhQjM0WGtHOVAzeTBhdTE4?oc=5"
+      ]
+    },
+    "MLCF": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "MLCF Stock Discussion and Investor Sentiment - Maple Leaf Cement Factory Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OG8yODlBdDJqRjZBaklsLXVEOXZnY0VjUlZMVjVtSG9wUmNnazhucnY4Z0hqTlgwVFdLc3M2OXlPTktUVFBYbkZIMUEzSXMtMFVnQ3NJYTJrMlg0?oc=5"
+      ]
+    },
+    "NML": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "NML Stock Discussion and Investor Sentiment - Nishat Mills Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95SjFSUUpHVFR2SHhDM3d2YzR4YWg5UE1xdDRzUG5iQjZhT1JEUEEyaWlUMTN5U1JoRjhhWW5XY2JLelhkWDdsZDZTM3VxcjJRMlpqbnFTLTl3clU?oc=5"
+      ]
+    },
+    "NRL": {
+      "score": 35.0,
+      "direction": "negative",
+      "materiality": "normal",
+      "confidence": "medium",
+      "summary": "Negative financial signals detected: fine, fine",
+      "headlines": [
+        "NRL Company Announcements - National Refinery Ltd - Investify",
+        "NRL Technical Analysis - National Refinery Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GMVBGZ1RFaGtyVUlIZTFFVlo3N29FZnp3UkU4ZEwyNkFCZVRXUFJxUlNTX1hxX2NCTHlNdzVGc3FYY2c0TWpOMU1YZGN5dWhKdkVoQUp0N1JKNkp4a0Jj?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uVjF5X01RVl9TU21yOWt0SDBzTmw3LWwxTm80RnAwVi1MTGM1endLVHBpbngyVWRtSjFKN0xkYm9VQ3BrMUk2REwyQU8tMXNxQWtOMGdPTDV0SXM?oc=5"
+      ]
+    },
+    "OGDC": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "OGDC Discovers Gas and Condensate at Bitrism North West-1 Well - Bloom Pakistan",
+        "OGDC Share Price Today - Oil and Gas Development Company Ltd - Investify",
+        "OGDC Company Announcements - Oil and Gas Development Company Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWJIODFzYkNjT21RSm1MY3VFMjV4d3owVVNmanJScDRZMHVlS0JCRUpTcFN0NmpLUmFfdW9DZ2h5OFdfU1lwbmc2TDlXOVR2WVNkZTV0Z0NHb1dpN21zN081M2IxSGRsTWlzX1FManA2YUxzNUY3TkliUlVFS3FwY2pTVHRzY0h2bklzcUQ1cURYSGc?oc=5",
+        "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uenBldElkOUE2b2VKRWFWaER1bS1IeHRKYURFdzA4a2R4NS1XWW9XNW1fVmVlbFFZNl83R0tVRm8yNWZKVGc4Q3pjZUFlZG1iM0M5Q3lR?oc=5",
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80c0dmTXVkWXRvQjRuakd3MWhjVkhRc0JxSEVsZzJTdEVncmRWRE1yTXhBallGVUtFMWZvMjlCdmY0aXE4RE16QjNVczBwU29wT0lEZERSSlZwbVhra1BNbA?oc=5"
+      ]
+    },
+    "PAEL": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "PAEL Stock Discussion and Investor Sentiment - Pak Elektron Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2NXhrS0VXS1F2OWxYSjVONTdnc1U0amh4MElwNUlZZ0k3YnhmckdQTVJaMzF4LVZSTW5YR3FpWERCTGNhaTF0NFJUazBSRHhrelN5T1NnbkFvcGcw?oc=5"
+      ]
+    },
+    "PIBTL": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "PIBTL Company Announcements - Pakistan International Bulk Terminal Ltd - Investify",
+        "PIBTL Share Price Today - Pakistan International Bulk Terminal Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tZEZZN1NuVExTRGFpRXhJaVVDZS01WnZ4dDlMUGZ6SnJROWVFOXhrQ2wtN21qOGxDd19xcThJay1ZU0pDSXRvUmZiQUNBZXRpYVlEdVJkU3o0YkhvX3BaUFpn?oc=5",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wVThuNlhuNTlEMFBmSzJ0Vndfb3lDTWROZTBPakdSVFlzSXNxS2JoRllGYmhGTHl0MnNpTDVaZUxDNFZLSll4bWxoYzFTQ0lYVk5MVGhfbw?oc=5"
+      ]
+    },
+    "PPL": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "PPL Competitors - Pakistan Petroleum Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PSlN0c0QwM3pPSGxaVW4yX3BuMkFKTWhjRW9tY0UxYjNCdTVxYmlpbDJhbEtrOEtxbGFJQVdyeGdRRXNiLXY5d21SNFVEaV94U3JJUndodlEtQk52?oc=5"
+      ]
+    },
+    "PRL": {
+      "score": 35.0,
+      "direction": "negative",
+      "materiality": "normal",
+      "confidence": "medium",
+      "summary": "Negative financial signals detected: fine, fine, fine",
+      "headlines": [
+        "PRL Share Price Today - Pakistan Refinery Ltd - Investify",
+        "PRL Stock Discussion and Investor Sentiment - Pakistan Refinery Ltd - Investify",
+        "Pakistan refinery margins fall 28% to $11.8 per barrel - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfeWRzYXEtbG1LVVlqaC1zVjlCNUJpcm9oZGZHMjMyZmp2cTkxU29PTTNxdHJvc0UwWC1tc3djdjQwQ3VDUjhQTzEyOWZ1ZFRHendzNg?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yZlZiRGlyX1REejgzZ3FLclF6aU1EeHY2VVVtVVhVRGMwWHVacnk1QW9XcFQxWXZSUGwxcTBMd0Z2TUNDT0piMlNycE5NZTk5ZzRCX2plX3lVazA?oc=5",
+        "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVhLcjFhdk5WOG5sYUdhZ2EtcDdfeGpvYXlMSG5vTm8wWTZ3TlpmVTBjSmxaazJ5a1hfQ3NhOFN5U25UbmQ5YkdCNC1wS1N2ZXR3WC0yRV91RTY3c0g1VTgwOEs2cS1YRGxYaVlzVnpYNFlRR2RfaFBWYzFYbHlUZ3NLLXg0dk91LTlfQnhOYkhvVlV1ZVVDMy1lbw?oc=5"
+      ]
+    },
+    "PSO": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "PSO Stock Discussion and Investor Sentiment - Pakistan State Oil Company Ltd - Investify",
+        "PSO Financial Results & Fundamentals - Pakistan State Oil Company Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwTHlxS1pJMUxMbkdmZDd5WHUwTTIwb2MyLXlsWUgyRjdGRXIwT09STzdocE1DMm5mNlE4TkNZVkh1ay1Md0RDLXdUeVdlcVhTeHlRWjZKMjBZTHc?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zTUthUmdFWlJqdmNKOHZKXzNYQ1ZHX1Rjam5aYWRiZzN1dlB3QWp4UXFsZ0RXTURqMENsT2NmS0NqQkZadWVuQVg0ampndnd2c1JRdlViVW1Od0xHdnc?oc=5"
+      ]
+    },
+    "SAZEW": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "Sazgar Engineering Works Ltd Stock Price Today | SAZG/PKR Live Chart & News - Traders Union"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84RGRYQnc2d0xyQmZVOTNTRlR5eUNMcUs0WjVCOUJ0OWRyZG1wd1U1dnFFbzl6VnE0UTFCbE92ZjFsY3Rqa1M4RXZ0VC0xNl9zV3A2eXppLUZRUENJeEY2aw?oc=5"
       ]
     },
     "SNGP": {
@@ -67,37 +335,80 @@
       "confidence": "low",
       "summary": "Positive financial signals detected: record",
       "headlines": [
-        "Departmental One Day Cup, 2016/17 - Sui Northern Gas Pipelines Limited Cricket Team Records & Stats - Cricinfo"
+        "Sui Northern Gas Pipelines Limited shares recording of corporate briefing session - Investify"
       ],
       "sources": [
-        "https://news.google.com/rss/articles/CBMitgFBVV95cUxONjd5VmRZdmM0NWNxQVhwV1NTcDdISnExRlpCWVI4T2c3SzM3QmtfUW5pVnZ2YW1NQzRXWjBnTDdWaWdHcjJFWDlVSS1jSjNNZm8zZnNPZXVHSUQwR0JFUElNSkZTVHRUeGZFQzQ4RFhwbjFvNmg4R1FmdEFIdzYtMHYwcUFuZkduUlFEV3dWQ3VOTlEyYlhhdkFMc2Z3bk9hMDEyY3BILWR0N043cnEtZGdTU0Z6dw?oc=5"
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lV283Wlk2b3RIdmtjdlpJWDVtWk5PRWhiMFkya0JyY25fa1pGaGc4ZzVLRnFGaGxlYzg2WV8wYjByTjlWeVB6S1pnMzUzZExTVDhJMlkySWVRM3oxMXR0ajJFOHpzajNEeXZCMVhPUQ?oc=5"
       ]
     },
-    "_MACRO": {
-      "score": 50.6,
+    "SYM": {
+      "score": 50.0,
       "direction": "neutral",
       "materiality": "normal",
       "confidence": "low",
       "summary": "Mixed or insufficient financial evidence; treated as neutral.",
       "headlines": [
-        "SE Fruits and Vegetable to refile IPO application with additional disclosures",
-        "Rupee registers gain against US dollar",
-        "Copper edges up on mine supply disruption, tight stocks",
-        "Pakistan’s growth during FY27 projected at 3.5pc, inflation at 9.9pc: IMF",
-        "Palm climbs to two-week high as El Niño supply fears outweigh stocks",
-        "India's ICICI Life posts key quarterly margin below estimates, shares slide",
-        "Indian benchmark shares jump as encouraging HCLTech earnings propel IT buying",
-        "Apple to unveil new smart home products, showcasing updated Siri AI"
+        "SYM Stock Discussion and Investor Sentiment - Symmetry Group Ltd - Investify",
+        "SYM Company Profile - Symmetry Group Ltd - Investify"
       ],
       "sources": [
-        "https://www.brecorder.com/news/40444003/se-fruits-and-vegetable-to-refile-ipo-application-with-additional-disclosures",
-        "https://www.brecorder.com/news/40444000/intra-day-update-rupee-records-gain-against-us-dollar",
-        "https://www.brecorder.com/news/40444002/copper-edges-up-on-mine-supply-disruption-tight-stocks",
-        "https://www.dawn.com/news/2036872/pakistans-growth-during-fy27-projected-at-35pc-inflation-at-99pc-imf",
-        "https://www.brecorder.com/news/40444001/palm-climbs-to-two-week-high-as-el-nino-supply-fears-outweigh-stocks",
-        "https://www.brecorder.com/news/40443999/indias-icici-life-posts-key-quarterly-margin-below-estimates-shares-slide",
-        "https://www.brecorder.com/news/40443998/indian-benchmark-shares-jump-as-encouraging-hcltech-earnings-propel-it-buying",
-        "https://www.brecorder.com/news/40443997/apple-to-unveil-new-smart-home-products-showcasing-updated-siri-ai"
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01X1JCblhWVE5hZmFRS0c3Y1hWdnh4aEFlSzJqekhodEFNQTVGYnpJZnZEZXVTdHdDbnpjVzA4VjNPX2NBVUM5Qk1LSnhFV3hzT0J0STc0enhoMkk?oc=5",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ldHBFQlpnQVZfNUVyUTBWZGxpaUFDcVRidm96aDJvdHA3bDh4b2ZQbjFlYmhNaHlBcjl3V0tvWGJHTTYwVXVqNHdEaEZTTUk5eUZpX2Jvcw?oc=5"
+      ]
+    },
+    "SYS": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "SYS Stock Discussion and Investor Sentiment - Systems Ltd - Investify",
+        "SYS Technical Analysis - Systems Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FQnNWY1paLVV2TDdFblFZc09yel9heUN3TWJyOF9zbmZUMUkyYlR0cWo3R2hHMEh3YjVhSGFqYzNGeWJrU3Y2b2hsbGpoclp6aFdET1lOSk02M2c?oc=5",
+        "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JTWt1Q0xIREFTVy00MFBZRWR6TFljWk9zSFNacFg4OF9UVGFBemhYRFBMUE9ES1VndWY1YnFucnRkTmNHaTB2bXFFWmpldjMwcU5IMlRBYUxWSjA?oc=5"
+      ]
+    },
+    "WAVES": {
+      "score": 50.0,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "WAVES Share Price Today - Waves Corporation Ltd - Investify"
+      ],
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQNndnMEVpYUVVOHBMODlsMF9pNUQxZDhpdTlBT3ZQTXJ2enBNQ1lLS3h2WXNrUkhXVVltZ0l5SUwzOENpVFgzdlZuS3kyZDJwUU82eGtLaw?oc=5"
+      ]
+    },
+    "_MACRO": {
+      "score": 51.7,
+      "direction": "neutral",
+      "materiality": "normal",
+      "confidence": "low",
+      "summary": "Mixed or insufficient financial evidence; treated as neutral.",
+      "headlines": [
+        "Diesel further down Rs3 per litre, petrol price remains unchanged",
+        "US pushes for Hormuz traffic increase at industry meeting, sources say",
+        "Govt reduces diesel price by Rs3 per litre as petrol rate remains unchanged",
+        "US, Canada made no progress in trade talks since last month, says Carney",
+        "Global shipping company set to resume Karachi operations from Dec 15",
+        "Cryptocurrency and Pakistan's financial security challenge",
+        "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+        "Experts seek regional energy integration to address South Asia's energy challenges"
+      ],
+      "sources": [
+        "https://www.brecorder.com/news/40453020/diesel-further-down-rs3-per-litre-petrol-price-remains-unchanged",
+        "https://www.brecorder.com/news/40453019/us-pushes-for-hormuz-traffic-increase-at-industry-meeting-sources-say",
+        "https://www.dawn.com/news/2050343/govt-reduces-diesel-price-by-rs3-per-litre-as-petrol-rate-remains-unchanged",
+        "https://www.brecorder.com/news/40453018/us-canada-made-no-progress-in-trade-talks-since-last-month-says-carney",
+        "https://www.brecorder.com/news/40453011/global-shipping-company-set-to-resume-karachi-operations-from-dec-15",
+        "https://www.brecorder.com/news/40453017/cryptocurrency-and-pakistans-financial-security-challenge",
+        "https://www.brecorder.com/news/40453016/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
+        "https://www.brecorder.com/news/40453015/experts-seek-regional-energy-integration-to-address-south-asias-energy-challenges"
       ]
     }
   }

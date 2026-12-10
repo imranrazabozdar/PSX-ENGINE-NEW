@@ -1,320 +1,320 @@
 {
-  "as_of": "2026-10-13",
+  "as_of": "2026-12-11",
   "source": "stockanalysis.com (PSX)",
   "data": {
     "PSO": {
-      "pe": 6.62,
-      "roe": 11.42,
-      "de": 1.45,
-      "div_yield": 2.78,
-      "eps_growth": 54.99
+      "pe": 3.72,
+      "roe": 17.57,
+      "de": 1.18,
+      "div_yield": 2.84,
+      "eps_growth": 83.92
     },
     "TREET": {
-      "pe": 11.95,
-      "roe": 8.63,
-      "de": 0.92,
-      "eps_growth": 48.68
+      "pe": 11.35,
+      "roe": 8.76,
+      "de": 0.93,
+      "eps_growth": 49.51
     },
     "FABL": {
-      "pe": 6.24,
-      "roe": 19.47,
-      "div_yield": 7.06,
-      "eps_growth": 7.93
+      "pe": 6.26,
+      "roe": 19.34,
+      "de": 1.04,
+      "div_yield": 6.97,
+      "eps_growth": 18.35
     },
     "AIRLINK": {
-      "pe": 7.49,
-      "roe": 32.66,
-      "de": 2.28,
-      "div_yield": 5.51,
-      "eps_growth": 31.12
+      "pe": 7.57,
+      "roe": 27.11,
+      "de": 1.8,
+      "eps_growth": 3.5
     },
     "MEBL": {
-      "pe": 10.64,
-      "roe": 32.98,
-      "div_yield": 5.91,
-      "eps_growth": -5.79
+      "pe": 10.26,
+      "roe": 32.73,
+      "de": 2.9,
+      "div_yield": 5.93,
+      "eps_growth": 0.8
     },
     "SYS": {
-      "pe": 14.56,
-      "roe": 22.81,
-      "de": 0.17,
-      "div_yield": 1.76,
-      "eps_growth": 23.27
+      "pe": 14.94,
+      "roe": 22.02,
+      "de": 0.19,
+      "div_yield": 1.68,
+      "eps_growth": 17.95
     },
     "LUCK": {
-      "pe": 6.57,
-      "roe": 22.38,
-      "de": 0.39,
-      "div_yield": 1.25,
-      "eps_growth": 15.71
+      "pe": 6.85,
+      "roe": 21.42,
+      "de": 0.37,
+      "div_yield": 1.21,
+      "eps_growth": 9.45
     },
     "FFC": {
-      "pe": 8.66,
-      "roe": 34.45,
-      "de": 0.39,
-      "div_yield": 6.95,
-      "eps_growth": 9.15
+      "pe": 9.02,
+      "roe": 34.11,
+      "de": 0.36,
+      "div_yield": 6.42,
+      "eps_growth": 8.78
     },
     "NRL": {
-      "pe": 8.38,
-      "roe": 11.55,
-      "de": 0.85
+      "pe": 2.17,
+      "roe": 28.0,
+      "de": 0.5
     },
     "DGKC": {
-      "pe": 6.71,
-      "roe": 10.76,
-      "de": 0.39,
-      "div_yield": 0.55,
-      "eps_growth": 27.92
+      "pe": 7.08,
+      "roe": 10.66,
+      "de": 0.36,
+      "div_yield": 0.5,
+      "eps_growth": 15.79
     },
     "OGDC": {
-      "pe": 5.33,
-      "roe": 16.9,
+      "pe": 4.78,
+      "roe": 17.72,
       "de": 0.0,
-      "div_yield": 5.66,
-      "eps_growth": 42.65
+      "div_yield": 5.83,
+      "eps_growth": 57.06
     },
     "PPL": {
-      "pe": 6.05,
-      "roe": 13.18,
+      "pe": 5.49,
+      "roe": 13.47,
       "de": 0.0,
-      "div_yield": 5.53,
-      "eps_growth": 8.6
+      "div_yield": 5.79,
+      "eps_growth": 17.86
     },
     "MARI": {
-      "pe": 8.77,
-      "roe": 28.78,
-      "de": 0.05,
-      "div_yield": 5.89,
-      "eps_growth": 32.9
+      "pe": 9.03,
+      "roe": 31.0,
+      "de": 0.06,
+      "div_yield": 5.37,
+      "eps_growth": 49.51
     },
     "HUBC": {
-      "pe": 5.06,
-      "roe": 22.42,
-      "de": 0.28,
-      "div_yield": 10.34,
-      "eps_growth": 7.59
+      "pe": 5.38,
+      "roe": 21.9,
+      "de": 0.26,
+      "div_yield": 9.5,
+      "eps_growth": 31.49
     },
     "ENGROH": {
-      "pe": 7.36,
-      "roe": 22.66,
-      "de": 1.45,
-      "eps_growth": -26.38
+      "pe": 7.86,
+      "roe": 22.32,
+      "de": 1.2,
+      "eps_growth": -13.82
     },
     "EFERT": {
-      "pe": 11.99,
-      "roe": 49.44,
-      "de": 2.35,
-      "div_yield": 7.85,
-      "eps_growth": -22.04
+      "pe": 11.83,
+      "roe": 52.89,
+      "de": 1.64,
+      "div_yield": 6.89,
+      "eps_growth": 0.19
     },
     "FCCL": {
-      "pe": 7.74,
-      "roe": 17.82,
-      "de": 0.37,
-      "div_yield": 2.94,
-      "eps_growth": 21.5
+      "pe": 7.87,
+      "roe": 19.5,
+      "de": 0.33,
+      "div_yield": 2.62,
+      "eps_growth": 33.53
     },
     "MLCF": {
-      "pe": 7.88,
-      "roe": 15.21,
-      "de": 0.88,
-      "eps_growth": 3.31
+      "pe": 8.17,
+      "roe": 16.21,
+      "de": 0.82,
+      "eps_growth": -0.2
     },
     "NML": {
-      "pe": 2.98,
-      "roe": 8.26,
-      "de": 0.48,
-      "div_yield": 1.64,
-      "eps_growth": 182.99
+      "pe": 2.9,
+      "roe": 8.53,
+      "de": 0.49,
+      "div_yield": 1.56,
+      "eps_growth": 271.4
     },
     "PAEL": {
-      "pe": 7.51,
-      "roe": 8.34,
-      "de": 0.33,
-      "eps_growth": 17.4
+      "pe": 7.09,
+      "roe": 8.14,
+      "de": 0.37,
+      "eps_growth": 11.72
     },
     "SEARL": {
-      "pe": 103.04,
-      "roe": 1.59,
-      "de": 0.23,
-      "div_yield": 1.3
+      "pe": 71.03,
+      "roe": 2.36,
+      "de": 0.25,
+      "div_yield": 1.29
     },
     "HCAR": {
-      "pe": 5.91,
-      "roe": 19.66,
-      "de": 0.08,
-      "div_yield": 4.44,
-      "eps_growth": 46.71
+      "pe": 4.99,
+      "roe": 21.54,
+      "de": 0.09,
+      "div_yield": 4.6,
+      "eps_growth": 46.44
     },
     "PRL": {
-      "pe": 3.73,
-      "roe": 45.49,
-      "de": 0.39
+      "pe": 1.78,
+      "roe": 68.11,
+      "de": 0.21
     },
     "ATRL": {
-      "pe": 4.85,
-      "roe": 15.34,
-      "div_yield": 1.48,
-      "eps_growth": 191.25
+      "pe": 2.19,
+      "roe": 23.92,
+      "div_yield": 1.97,
+      "eps_growth": 466.59
     },
     "SNGP": {
-      "pe": 3.91,
-      "roe": 19.36,
-      "de": 2.66,
-      "div_yield": 3.34,
-      "eps_growth": -20.84
+      "pe": 3.69,
+      "roe": 19.12,
+      "de": 1.87,
+      "div_yield": 3.44,
+      "eps_growth": 1.56
     },
     "SSGC": {
-      "roe": -16.9,
-      "de": 11.36,
-      "div_yield": 2.21
+      "pe": 8.59,
+      "roe": 12.01,
+      "de": 5.97
     },
     "SAZEW": {
-      "pe": 3.97,
-      "roe": 70.75,
-      "de": 0.12,
-      "div_yield": 4.52,
-      "eps_growth": 44.49
+      "pe": 3.66,
+      "roe": 63.84,
+      "de": 0.17,
+      "div_yield": 4.98,
+      "eps_growth": 40.44
     },
     "FFL": {
-      "pe": 35.47,
-      "roe": 9.11,
-      "de": 0.57,
-      "eps_growth": -7.02
+      "pe": 43.22,
+      "roe": 8.01,
+      "de": 0.56,
+      "eps_growth": -16.01
     },
     "CPHL": {
-      "pe": 18.4,
-      "roe": 7.28,
-      "de": 0.29,
-      "div_yield": 5.5,
-      "eps_growth": -11.4
+      "pe": 16.41,
+      "roe": 7.54,
+      "de": 0.28,
+      "div_yield": 5.83,
+      "eps_growth": -6.63
     },
     "GHNI": {
-      "pe": 6.19,
-      "roe": 38.58,
-      "div_yield": 1.19,
-      "eps_growth": 51.12
+      "pe": 6.07,
+      "roe": 39.65,
+      "div_yield": 1.06,
+      "eps_growth": 43.93
     },
     "GAL": {
-      "pe": 4.3,
-      "roe": 36.18,
-      "de": 0.03,
-      "div_yield": 2.48,
-      "eps_growth": 56.69
+      "pe": 3.99,
+      "roe": 36.28,
+      "de": 0.02,
+      "div_yield": 2.36,
+      "eps_growth": 40.76
     },
     "KEL": {
-      "pe": 39.27,
+      "pe": 39.33,
       "roe": 2.29,
       "de": 2.3
     },
     "PIBTL": {
-      "pe": 7.21,
-      "roe": 19.66,
-      "de": 0.19
+      "pe": 6.24,
+      "roe": 19.97,
+      "de": 0.18,
+      "eps_growth": 454.02
     },
     "TELE": {
-      "pe": 14.02,
-      "roe": 8.18,
-      "de": 0.13
+      "pe": 22.55,
+      "roe": 5.28,
+      "de": 0.13,
+      "eps_growth": -16.68
     },
     "DCL": {
-      "roe": -0.59,
+      "roe": -0.06,
       "de": 0.16
     },
     "GGL": {
-      "pe": 4.56,
-      "roe": 16.09,
-      "de": 0.49,
-      "eps_growth": -53.53
+      "pe": 5.78,
+      "roe": 14.14,
+      "de": 0.39,
+      "eps_growth": -58.69
     },
     "BNL": {
-      "pe": 26.19,
-      "roe": 4.71,
-      "de": 0.37,
-      "eps_growth": -58.89
+      "roe": -0.72,
+      "de": 0.36
     },
     "ILP": {
-      "pe": 10.42,
-      "roe": 20.1,
-      "de": 1.29,
-      "div_yield": 4.24,
-      "eps_growth": 128.91
+      "pe": 9.88,
+      "roe": 21.3,
+      "de": 1.24,
+      "div_yield": 3.99,
+      "eps_growth": 83.02
     },
     "FCL": {
-      "pe": 8.09,
-      "roe": 13.67,
-      "de": 0.85,
-      "div_yield": 5.66,
-      "eps_growth": 66.16
+      "pe": 7.35,
+      "roe": 12.85,
+      "de": 0.73,
+      "div_yield": 6.49,
+      "eps_growth": 39.77
     },
     "JVDC": {
-      "pe": 13.2,
+      "pe": 13.56,
       "roe": 14.05,
-      "de": 0.16,
-      "div_yield": 4.43,
-      "eps_growth": 138.99
+      "de": 0.14,
+      "div_yield": 4.39,
+      "eps_growth": 166.06
     },
     "AGP": {
-      "pe": 11.5,
-      "roe": 26.4,
-      "de": 0.73,
-      "div_yield": 5.23,
-      "eps_growth": 8.09
+      "pe": 11.84,
+      "roe": 24.76,
+      "de": 0.76,
+      "div_yield": 5.31,
+      "eps_growth": -3.94
     },
     "WAVES": {
-      "pe": 4.25,
-      "roe": 5.03,
-      "de": 0.58,
-      "eps_growth": -53.85
+      "pe": 2.8,
+      "roe": 6.95,
+      "de": 0.59,
+      "eps_growth": -33.84
     },
     "TOMCL": {
-      "pe": 48.34,
-      "roe": 1.8,
-      "de": 0.09,
-      "eps_growth": -77.16
+      "roe": -0.74,
+      "de": 0.09
     },
     "IMAGE": {
-      "pe": 8.03,
-      "roe": 14.52,
-      "de": 0.4,
-      "div_yield": 4.35,
-      "eps_growth": -13.2
+      "pe": 8.9,
+      "roe": 12.16,
+      "de": 0.38,
+      "div_yield": 4.51,
+      "eps_growth": -21.11
     },
     "SYM": {
-      "pe": 15.86,
-      "roe": 9.96,
-      "de": 0.29,
-      "div_yield": 0.83,
-      "eps_growth": 26.3
+      "pe": 12.77,
+      "roe": 9.94,
+      "de": 0.28,
+      "div_yield": 1.01,
+      "eps_growth": 25.76
     },
     "FCEPL": {
-      "pe": 17.25,
-      "roe": 33.64,
-      "de": 0.27,
-      "div_yield": 2.7,
-      "eps_growth": 154.56
+      "pe": 16.75,
+      "roe": 38.03,
+      "de": 0.17,
+      "div_yield": 2.27,
+      "eps_growth": 210.45
     },
     "KOHC": {
-      "pe": 7.14,
-      "roe": 20.07,
-      "de": 0.11,
-      "eps_growth": -2.77
+      "pe": 7.27,
+      "roe": 19.61,
+      "de": 0.09,
+      "eps_growth": 3.44
     },
     "SLM": {
-      "div_yield": 3.87
+      "div_yield": 3.98
     },
     "SLGL": {
-      "pe": 6.2,
-      "roe": 12.63,
-      "de": 0.14,
-      "eps_growth": -28.33
+      "pe": 6.39,
+      "roe": 12.9,
+      "de": 0.13,
+      "eps_growth": -23.3
     },
     "THCCL": {
-      "pe": 9.26,
-      "roe": 35.44,
-      "de": 0.61,
-      "eps_growth": 46.65
+      "pe": 15.36,
+      "roe": 23.33,
+      "de": 0.57,
+      "div_yield": 0.68,
+      "eps_growth": -18.34
     }
   }
 }
