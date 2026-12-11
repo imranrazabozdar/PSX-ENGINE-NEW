@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-10T19:00:30.342977+00:00",
+  "fetched_at": "2026-12-11T20:15:58.646977+00:00",
   "window_hours": 24,
-  "cutoff": "2026-12-09T19:00:30.342977+00:00",
+  "cutoff": "2026-12-10T20:15:58.646977+00:00",
   "universe": [
     "PSO",
     "TREET",
@@ -61,710 +61,638 @@
     "profit.pakistantoday.com.pk",
     "news.google.com"
   ],
-  "count": 88,
+  "count": 79,
   "items": [
     {
       "symbol": "_macro",
-      "title": "Diesel further down Rs3 per litre, petrol price remains unchanged",
-      "url": "https://www.brecorder.com/news/40453020/diesel-further-down-rs3-per-litre-petrol-price-remains-unchanged",
-      "published": "2026-12-10T22:05:26+05:00",
-      "summary": "Pakistan government further decreased the price of high-speed diesel by Rs3 to Rs332 per litre, while keeping the petrol rate unchanged at Rs315 per litre, effective for Friday, December 11, 2026.\nThe Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Thursday, saying they were determined under the petroleum products pricing mechanism approved by the federal",
+      "title": "Govt reduces diesel price by Rs4, petrol's by Rs2 per litre",
+      "url": "https://www.brecorder.com/news/40453195/govt-reduces-diesel-price-by-rs4-petrols-by-rs2-per-litre",
+      "published": "2026-12-11T23:49:27+05:00",
+      "summary": "Pakistan government decreased the price of high-speed diesel by Rs4 to Rs328 per litre and the petrol rate by Rs2 to Rs313 per litre, effective for the next three days.\nThe Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Friday, saying they were determined under the petroleum products pricing mechanism approved by the federal government.\n\n\n\n\n\n  \n  \n  Full",
       "source": "Business Recorder"
     },
     {
       "symbol": "_macro",
-      "title": "US pushes for Hormuz traffic increase at industry meeting, sources say",
-      "url": "https://www.brecorder.com/news/40453019/us-pushes-for-hormuz-traffic-increase-at-industry-meeting-sources-say",
-      "published": "2026-12-10T21:54:18+05:00",
-      "summary": "LONDON: US officials pressed shipping companies and oil traders to increase traffic through the Strait of Hormuz at a meeting this week, but offered no additional military support despite the security risks, said four people familiar with the talks.\nUS Central Command said in a statement that more than 100 representatives from US and international partners as well as maritime industry leaders took",
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticises tech leaders",
+      "url": "https://www.brecorder.com/news/40453199/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticises-tech-leaders",
+      "published": "2026-12-11T23:41:39+05:00",
+      "summary": "Anthropic raised its assessment of catastrophic risks from automated AI research on Thursday, while ‌its CEO criticised tech leaders, including Mark Zuckerberg and Jensen Huang, for failing to understand the complexity and unpredictability of AI systems.\nThe developments underscore growing concerns about the pace of AI advances and developers’ ability to assess and contain potential risks as incre",
       "source": "Business Recorder"
     },
     {
       "symbol": "_macro",
-      "title": "Govt reduces diesel price by Rs3 per litre as petrol rate remains unchanged",
-      "url": "https://www.dawn.com/news/2050343/govt-reduces-diesel-price-by-rs3-per-litre-as-petrol-rate-remains-unchanged",
-      "published": "2026-12-10T21:53:11+05:00",
+      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
+      "url": "https://www.brecorder.com/news/40453198/trump-says-russias-putin-has-agreed-to-a-holiday-ceasefire",
+      "published": "2026-12-11T23:31:12+05:00",
+      "summary": "WASHINGTON: Russian president Vladimir Putin has agreed to a holiday ceasefire ​later this month, with Moscow and ‌Kyiv weighing additional days around the Christmas holiday, US President Donald Trump said on Friday following what ​he called a “very productive” call with ​his Russian counterpart.\nPutin agreed to a ceasefire ⁠in the ongoing war in Ukraine from ​December 31 to January 2 and from Jan",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Pak-Afghan borders to remain closed until security situation improves: Senate told",
+      "url": "https://www.brecorder.com/news/40453184/pak-afghan-borders-to-remain-closed-until-security-situation-improves-senate-told",
+      "published": "2026-12-11T23:20:51+05:00",
+      "summary": "Minister for Parliamentary Affairs Dr Tariq Fazal Chaudhry informed the Senate on Friday that Pak-Afghan border crossings, including in Balochistan, would remain closed until the security situation improved, citing terrorist activities and cross-border infiltration as major concerns.\nResponding to a question, the minister said the government was making efforts to resolve the issue at the earliest ",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Pakistan keen to benefit from Russia's expertise in various sectors: PM Shehbaz",
+      "url": "https://www.brecorder.com/news/40453197/pakistan-keen-to-benefit-from-russias-expertise-in-various-sectors-pm-shehbaz",
+      "published": "2026-12-11T23:14:23+05:00",
+      "summary": "Prime Minister Shehbaz Sharif expressed on Friday Pakistan’s interest in benefiting from Russia’s knowledge, experience, and expertise across various sectors, state-run Radio Pakistan reported.\nIn his opening remarks during a meeting with a delegation of the Russian company CRPT in Islamabad, the prime minister recalled his recent visit to Russia and observed that the country had undergone a compl",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Pakistan, Huawei discuss cooperation in AI, cybersecurity, and digital infrastructure",
+      "url": "https://www.brecorder.com/news/40453196/pakistan-huawei-discuss-cooperation-in-ai-cybersecurity-and-digital-infrastructure",
+      "published": "2026-12-11T22:46:49+05:00",
+      "summary": "Pakistan’s IT minister Shaza Fatima Khawaja held talks with a high-level Huawei delegation, led by its Global President for Cyber Security and Privacy Protection, Jeff Wang, to explore collaboration in artificial intelligence, cybersecurity, digital infrastructure, connectivity, innovation, and skills development.\nAlongside the discussions, three memoranda of understanding (MoUs) were signed to st",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "IMF board to take up Pakistan's loan programmes",
+      "url": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
+      "published": "2026-12-11T22:34:28+05:00",
+      "summary": "WASHINGTON: The International Monetary Fund’s (IMF) Executive Board will review Pakistan’s loan programmes on Friday, following a staff-level agreement reached with the government in October in this regard.\nAccording to the IMF’s Executive Board calendar, Pakistan is third on the agenda for Dec 11.\nThe board is scheduled to consider Egypt’s eighth review under its Extended Fund Facility (EFF) and ",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Govt lowers petrol rate by Rs2 per litre, diesel price by Rs4 per litre",
+      "url": "https://www.dawn.com/news/2050588/govt-lowers-petrol-rate-by-rs2-per-litre-diesel-price-by-rs4-per-litre",
+      "published": "2026-12-11T22:07:20+05:00",
       "summary": "Pakistan fuel prices, 2026\n    Official ex-depot prices (PKR/litre) — OGRA &amp; Ministry of Energy notifications\n  \n\n  \n    Petrol (MS-92)\n    Diesel (HSD)\n    Pre-crisis baseline\n  \n\n  \n    \n    \n    \n  \n\n  \n    \n  \n\n  \n    Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com &nbsp;&middot;&nbsp;\n    \n  \n\n\n\n\n.fpw-root {\n  --fpw-navy:   #0a2240;\n  --fpw-red:    #b5341a;\n  --fpw-grey: ",
       "source": "Dawn Business"
     },
     {
       "symbol": "_macro",
-      "title": "US, Canada made no progress in trade talks since last month, says Carney",
-      "url": "https://www.brecorder.com/news/40453018/us-canada-made-no-progress-in-trade-talks-since-last-month-says-carney",
-      "published": "2026-12-10T21:51:13+05:00",
-      "summary": "OTTAWA: The United States and Canada have made no progress in talks on a potential trade deal since the leaders of the two nations met last month, Prime Minister Mark Carney told reporters on Thursday.\nCanada is seeking an agreement that would cut US tariffs on important products such as steel and aluminum. In August, President Trump threatened to raise tariffs on all cars, trucks and automotive p",
+      "title": "Wall St seesaws as AI recovery is met with oil weakness, rate-hike bets",
+      "url": "https://www.brecorder.com/news/40453194/wall-st-seesaws-as-ai-recovery-is-met-with-oil-weakness-rate-hike-bets",
+      "published": "2026-12-11T20:53:59+05:00",
+      "summary": "Wall Street’s main indexes struggled for direction on Friday as gains in consumer discretionary and industrial stocks were offset by weakness in energy and tech as the market attempted to recover from an AI-led selloff.\nThe market suffered a bruising session on Thursday, when all three major indexes closed about 3% lower, with mounting worries over debt tied to AI infrastructure projects and uncer",
       "source": "Business Recorder"
     },
     {
       "symbol": "_macro",
-      "title": "Global shipping company set to resume Karachi operations from Dec 15",
-      "url": "https://www.brecorder.com/news/40453011/global-shipping-company-set-to-resume-karachi-operations-from-dec-15",
-      "published": "2026-12-10T21:22:12+05:00",
-      "summary": "Karachi Port Trust (KPT) has announced that CMA CGM, one of the world’s largest container shipping companies with its headquarters in France, is set to resume its weekly import and export operations from Karachi to the world from December 15, raising hopes of more direct services to the US and Europe and boosting Pakistan’s global shipping connectivity.\nThe revival of the weekly service follows th",
+      "title": "Yemen's Houthis threaten Saudi capital's towers, Jeddah port",
+      "url": "https://www.brecorder.com/news/40453185/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port",
+      "published": "2026-12-11T19:42:22+05:00",
+      "summary": "Yemen’s Houthis called on Friday for the immediate evacuation of Saudi Arabia’s Red Sea port of Jeddah and of towers in the financial district of the kingdom’s capital Riyadh ahead of what they said were planned military operations.\nHouthi military spokesman Yahya Saree said Jeddah port had become a “legitimate target” in response to Saudi strikes on Yemen’s Hodeidah port.\nShortly after the warnin",
       "source": "Business Recorder"
     },
     {
       "symbol": "_macro",
-      "title": "Cryptocurrency and Pakistan's financial security challenge",
-      "url": "https://www.brecorder.com/news/40453017/cryptocurrency-and-pakistans-financial-security-challenge",
-      "published": "2026-12-10T21:18:53+05:00",
-      "summary": "Virtual assets have been rapidly embraced in Pakistan, resulting in a dual financial reality. In the context of macroeconomic instability, ongoing inflation, foreign exchange limitations, and the high level of informal trading, digital currencies have become hugely popular among retail investors and businesses. But this growth has also created a powerful new money laundering and terrorism financin",
+      "title": "Punch the snow monkey dies in Japan",
+      "url": "https://www.brecorder.com/news/40453193/punch-the-snow-monkey-dies-in-japan",
+      "published": "2026-12-11T19:33:23+05:00",
+      "summary": "TOKYO: Punch the baby snow monkey, whose devotion to a stuffed orangutan captured hearts around the world, died on Friday, a zoo near Tokyo where he lived announced, triggering an outpouring of grief online.\nThe Japanese macaque had become an international sensation this year, spawning memes and even winning over the White House, drawn in by his charm and sad backstory.\nPunch’s mother abandoned hi",
       "source": "Business Recorder"
     },
     {
       "symbol": "_macro",
-      "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
-      "url": "https://www.brecorder.com/news/40453016/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
-      "published": "2026-12-10T20:52:26+05:00",
-      "summary": "SANAA: The Saudi-led coalition launched widespread strikes on Yemen on Thursday, Houthi media reported, a day after the group hit a landmark skyscraper in the heart of Riyadh.\nThe Saba news agency reported Saudi strikes on Yemen’s Houthi-controlled capital Sanaa and the key port city of Hodeidah, as well as Taiz and Dhamar governorates.\nThe Houthis struck one of the Saudi capital’s tallest skyscra",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Experts seek regional energy integration to address South Asia's energy challenges",
-      "url": "https://www.brecorder.com/news/40453015/experts-seek-regional-energy-integration-to-address-south-asias-energy-challenges",
-      "published": "2026-12-10T20:51:19+05:00",
-      "summary": "The 3rd Asia Energy Transition Summit concluded on Wednesday with parliamentarians and energy experts from across South Asia calling for greater regional cooperation to address shared energy security challenges, strengthen renewable energy systems, and reduce dependence on imported fossil fuels.\nThe summit, organised by the Pakistan Renewable Energy Coalition (PREC) in collaboration with the Allia",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "S&P 500, Dow fall as rate-hike bets build; Broadcom-led chip gains cap losses",
-      "url": "https://www.brecorder.com/news/40453014/sampp-500-dow-fall-as-rate-hike-bets-build-broadcom-led-chip-gains-cap-losses",
-      "published": "2026-12-10T20:31:14+05:00",
-      "summary": "The S&amp;P 500 and the Dow declined on Thursday, with gains in some technology and semiconductor stocks limiting weakness in the broader market, while investors fueled interest rate-hike bets after the latest inflation reading.\nMonthly US consumer prices fell in November as gasoline prices retreated, offering households some relief, but price pressures remained elevated. Separately, initial joble",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Trump says expects to extend China trade truce",
-      "url": "https://www.brecorder.com/news/40453013/trump-says-expects-to-extend-china-trade-truce",
-      "published": "2026-12-10T20:26:06+05:00",
-      "summary": "WASHINGTON: US President Donald Trump said Thursday, ahead of his expected meeting with Chinese leader Xi Jinping at the G20, that Washington’s trade truce with Beijing will be extended.\nAsked if both leaders would prolong the pause, which expires January 10, Trump told reporters: “We’ll extend it, yeah, we’ll do better. They’re going to buy a lot more soybeans and other things.”\nTrump and Xi are ",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "SBP-held foreign exchange reserves rise $11mn to $21.62bn",
-      "url": "https://www.brecorder.com/news/40453012/sbp-held-foreign-exchange-reserves-rise-11mn-to-2162bn",
-      "published": "2026-12-10T20:00:01+05:00",
-      "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $11 million to $21.62 billion during the week ended December 4, 2026, the central bank said on Thursday.\nThe country’s total liquid foreign reserves stood at $26.74 billion as of December 4, 2026.\nAccording to the SBP’s latest data, net foreign reserves held by commercial banks stood at $5.12 billion during the week un",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "EU to sanction Iran over supermarket fridge hack",
-      "url": "https://www.brecorder.com/news/40453010/eu-to-sanction-iran-over-supermarket-fridge-hack",
-      "published": "2026-12-10T19:43:19+05:00",
-      "summary": "BRUSSELS: The European Union is set to approve new sanctions against Iran over a major cyberattack on supermarket fridges that France has blamed on Tehran, diplomatic sources said Thursday.\nAmbassadors for the EU’s 27 nations agreed Wednesday to move ahead with measures targeting those responsible for the hack, two European diplomats confirmed to AFP.\nEU foreign ministers should formally approve t",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-      "url": "https://www.brecorder.com/news/40453009/anthropic-ceo-dario-amodei-named-times-person-of-the-year",
-      "published": "2026-12-10T19:25:58+05:00",
-      "summary": "NEW YORK: Time magazine named Anthropic CEO Dario Amodei its “Person of the Year” on Thursday, citing his role making historic decisions about the ways AI will change the world.\n“For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-­defining race, Dario Amodei is TIME’s 2026 Person of the Year,” Editor-in-Chief Sam Jacob",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "US consumer inflation slows in November, in line with expectations",
-      "url": "https://www.brecorder.com/news/40453008/us-consumer-inflation-slows-in-november-in-line-with-expectations",
-      "published": "2026-12-10T19:17:08+05:00",
-      "summary": "WASHINGTON: US consumer inflation slowed slightly in November compared to the previous month, government data released Thursday showed, in line with analyst expectations.\nThe consumer price index (CPI) for November decreased by 0.1 percent compared to the previous month, data from the Bureau of Labor Statistics (BLS) showed, with the year-on-year figure coming in at 3.7 percent.\nOctober’s data did",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Iranian provinces close schools, universities to save energy",
-      "url": "https://www.brecorder.com/news/40453007/iranian-provinces-close-schools-universities-to-save-energy",
-      "published": "2026-12-10T19:13:45+05:00",
-      "summary": "TEHRAN: Schools and universities in western Iran will be closed for more than a week to conserve energy as the country grapples with shortages worsened by the Middle East war, state TV reported Thursday.\nIran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices and public institutions for the day.\nOn Thursday, state media said sch",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Rupee registers gain against US dollar",
-      "url": "https://www.brecorder.com/news/40452994/intra-day-update-rupee-records-gain-against-us-dollar",
-      "published": "2026-12-10T18:47:52+05:00",
-      "summary": "The Pakistani rupee gained against the US dollar, appreciating 0.01% in the inter-bank market on Thursday.\nThe local unit closed the day at 276.27, a gain of Re0.03 against the greenback.\nOn Wednesday, the local unit closed at 276.30 against the dollar.\n    \n        \n    \n        \n    \n\n        \n    \nInternationally, the US dollar firmed against major peers on Thursday, edging back towards a 21-mo",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Britain secures over $700mn in India deals as minister visits Delhi",
-      "url": "https://www.brecorder.com/news/40453006/britain-secures-over-700mn-in-india-deals-as-minister-visits-delhi",
-      "published": "2026-12-10T18:34:50+05:00",
-      "summary": "NEW DELHI: Britain has secured more than $700 million in investments from India in sectors including artificial intelligence and clean energy, the Treasury announced Thursday, a move expected to create more than 2,600 jobs.\nThe investment commitments were unveiled after British finance minister John Healey met his Indian counterpart Nirmala Sitharaman during his first official visit to New Delhi.\n",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "India, Canada seek safeguards for intelligence sharing after 2023 rupture",
-      "url": "https://www.brecorder.com/news/40453004/india-canada-seek-safeguards-for-intelligence-sharing-after-2023-rupture",
-      "published": "2026-12-10T17:51:26+05:00",
-      "summary": "NEW DELHI: India and Canada aim to finalise an accord to protect sensitive information during Prime Minister Narendra Modi’s upcoming visit, three Indian sources said, as the nations seek to rebuild trust shattered by a 2023 diplomatic crisis.\nThe proposed agreement would establish safeguards for exchanging classified government information, potentially paving the way for closer cooperation in def",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
-      "url": "https://www.brecorder.com/news/40453003/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say",
-      "published": "2026-12-10T17:35:43+05:00",
-      "summary": "Chinese AI startup DeepSeek is seeking a valuation of around $250 billion in an IPO and aims to file documents for the planned Shanghai listing by early February next year, two people with knowledge of the matter said.\nIf achieved, the valuation would represent a nearly threefold jump from just a couple of months ago, defying concerns about the AI sector globally and in China, where listed tech co",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Rainstorm kills four, including a child, in Gaza as floods wash away tents of displaced families",
-      "url": "https://www.brecorder.com/news/40453002/rainstorm-kills-four-including-a-child-in-gaza-as-floods-wash-away-tents-of-displaced-families",
-      "published": "2026-12-10T17:25:14+05:00",
-      "summary": "CAIRO: Four Palestinians, including a child, died in the Gaza Strip on Thursday in separate incidents caused by heavy rain and strong winds, medics and local authorities said, as tens of thousands of tents sheltering displaced people flooded.\nA 14-year-old child was killed when a wall collapsed on a tent housing his family in Gaza City, while three others died at a nearby site when a part of their",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "PRL",
-      "title": "PRL Share Price Today - Pakistan Refinery Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfeWRzYXEtbG1LVVlqaC1zVjlCNUJpcm9oZGZHMjMyZmp2cTkxU29PTTNxdHJvc0UwWC1tc3djdjQwQ3VDUjhQTzEyOWZ1ZFRHendzNg?oc=5",
-      "published": "2026-12-10T17:19:30+00:00",
-      "summary": "PRL Share Price Today - Pakistan Refinery Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Nepra notifies additional cost of Rs1.195 per unit to nationwide electricity consumers",
-      "url": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
-      "published": "2026-12-10T17:06:55+05:00",
-      "summary": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) has notified an additional cost of Rs1.195 per unit to nationwide electricity consumers under the quarterly tariff adjustment (QTA) mechanism, allowing power companies to bill another Rs21bn in the December to February period.\nThis is in addition to Rs2.86 per unit flat additional fuel cost notified a day earlier over the same bil",
+      "title": "Short-term inflation clocks in at 9.78pc",
+      "url": "https://www.dawn.com/news/2050579/short-term-inflation-clocks-in-at-978pc",
+      "published": "2026-12-11T19:32:32+05:00",
+      "summary": "ISLAMABAD: Short-term inflation was recorded at 9.78 per cent year-on-year in the week ending on Dec 10, owing to high prices of wheat flour and energy products, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday.\nThe Sensitive Price Indicator (SPI), which is used to gauge inflation on a weekly basis, comprises 51 items, with prices collected from 50 markets i",
       "source": "Dawn Business"
     },
     {
       "symbol": "_macro",
-      "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
-      "url": "https://www.brecorder.com/news/40453001/fed-rate-hike-exposes-trumps-dimming-influence-over-us-central-bank",
-      "published": "2026-12-10T16:48:25+05:00",
-      "summary": "President Donald Trump’s efforts to bring the Federal Reserve under his influence have at times seemed unstoppable, from the cluster of allies he awarded seats on its board in his first term in the White House to legal broadsides and the installation of a new head of the US central bank in his second.\nFor all that meddling, as Trump enters his final two years in office, the Fed stands as perhaps t",
+      "title": "Copper hits two-week low as AI demand worries, rate outlook weigh",
+      "url": "https://www.brecorder.com/news/40453192/copper-hits-two-week-low-as-ai-demand-worries-rate-outlook-weigh",
+      "published": "2026-12-11T19:20:57+05:00",
+      "summary": "LONDON: Copper prices fell to a two-week low on Friday as concerns about AI-related demand and expectations of higher interest rates dampened risk appetite for growth-sensitive metals.\nBenchmark three-month copper on the London Metal Exchange was down 0.5% at $12,055 a metric ton in official open-outcry trading, having hit $11,913, its lowest in two weeks, earlier in the session as Asian stock mar",
       "source": "Business Recorder"
     },
     {
       "symbol": "_macro",
-      "title": "Maersk says fuel costs likely to remain elevated into first quarter of 2027",
-      "url": "https://www.brecorder.com/news/40452999/maersk-says-fuel-costs-likely-to-remain-elevated-into-first-quarter-of-2027",
-      "published": "2026-12-10T16:37:50+05:00",
-      "summary": "COPENHAGEN: Danish shipping firm Maersk said on Thursday that fuel costs for transport were likely to remain elevated into the first quarter of 2027 even as crude oil market conditions improve.\nGlobal energy prices soared this year amid the US-Israeli war against Iran and the latter’s attacks on neighbouring countries and a blockade of the Strait of Hormuz, a key export route for oil and LNG from ",
+      "title": "China, Britain agree to expand military cooperation",
+      "url": "https://www.brecorder.com/news/40453191/china-britain-agree-to-expand-military-cooperation",
+      "published": "2026-12-11T19:12:28+05:00",
+      "summary": "BEIJING: China and Britain agreed to strengthen military ties and expand cooperation during defence talks held in China on Friday, the Chinese defence ministry said.\nBoth sides exchanged views on bilateral military relations, the international and regional security situation, and agreed to continue strengthening strategic communication and expanding cooperation, the ministry said about the talks.\n",
       "source": "Business Recorder"
     },
     {
-      "symbol": "_macro",
-      "title": "Japan deepens Middle East oil ties despite Iran war risks",
-      "url": "https://www.brecorder.com/news/40452998/japan-deepens-middle-east-oil-ties-despite-iran-war-risks",
-      "published": "2026-12-10T16:34:32+05:00",
-      "summary": "TOKYO: Japan is redoubling its commitment to Middle Eastern crude in the aftermath of the Iran war, expanding joint strategic reserves, backing pipelines to bypass the Strait of Hormuz and sourcing more from the United Arab Emirates.\nThe world’s No.5 oil buyer Japan was forced to find expensive alternatives as the war disrupted flows through Hormuz. Now it is turning back to the region that accoun",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Conway, Nicholls frustrate Australia as New Zealand trail by 231",
-      "url": "https://www.brecorder.com/news/40452995/conway-nicholls-frustrate-australia-as-new-zealand-trail-by-231",
-      "published": "2026-12-10T16:20:03+05:00",
-      "summary": "PERTH: Devon Conway and Henry Nicholls frustrated Australia with a battling 139-run stand Thursday to leave New Zealand trailing by 231 on day two in Perth, after Mitchell Starc matched James Anderson for the most first-over wickets in Test cricket.\nAt stumps in the first Test the visitors were 148-2 with Nicholls not-out 74 and nightwatchman Will O’Rourke yet to score.\nConway was out for 68 short",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Copper pulls back on strong dollar, worries of higher rates",
-      "url": "https://www.brecorder.com/news/40452993/copper-pulls-back-on-strong-dollar-worries-of-higher-rates",
-      "published": "2026-12-10T15:48:51+05:00",
-      "summary": "LONDON: Copper prices eased on Thursday, weighed down by a stronger dollar and concerns that firmer US interest rates will curb economic growth and metals demand.\nBenchmark three-month copper on the London Metal Exchange fell 0.9% to $12,247 a metric ton by 1015 GMT, after rising 1.6% on Wednesday.\n“Weakness across base metals largely reflects renewed macroeconomic pressure following the Fed’s lat",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Remittances increase 15.6pc YoY in Nov 2026: SBP",
-      "url": "https://www.dawn.com/news/2050318/remittances-increase-156pc-yoy-in-nov-2026-sbp",
-      "published": "2026-12-10T15:39:38+05:00",
-      "summary": "Workers’ remittances increased by 15.6 per cent year-on-year in November, taking cumulative growth to 14.9pc during the first five months of FY27 compared with the corresponding period of FY26.\nAccording to the data released by the State Bank of Pakistan (SBP) on Thursday, the country received $3.7 billion from overseas Pakistanis in November, up 15.6pc from a year ago.\nHowever, November’s remitta",
-      "source": "Dawn Business"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Nvidia slashes CEO Huang's salary to $1 as chipmaker details mounting legal woes",
-      "url": "https://www.dawn.com/news/2050290/nvidia-slashes-ceo-huangs-salary-to-1-as-chipmaker-details-mounting-legal-woes",
-      "published": "2026-12-10T15:09:03+05:00",
-      "summary": "Nvidia slashed CEO Jensen Huang’s salary to $1 a year and laid bare the ​myriad risks facing the chipmaker from government probes to shareholder lawsuits and potential export-control penalties, according to regulatory filings on Wednesday.\nHuang agreed to forfeit about $189 million ‌in unvested stock awards when he resigned last month over violations of company policies, Nvidia said in a filing.\nO",
-      "source": "Dawn Business"
-    },
-    {
-      "symbol": "FABL",
-      "title": "Inverex Xio Fleet Financing via Faysal Bank - Auto Power",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OVjFIRFFwOHNEVjAyeldCQmxDTmQwS3ZlcG5sVDhfOENld3A2MTRMZ2pRRUh6T0lMZTQxMk82M2ptekdtZ1JUUnFxU3R5dWZRWURQLUxiam5KQWsyQ1dGVFJLM1lyUUgwUzRpS3gyTW5sbHM?oc=5",
-      "published": "2026-12-10T15:08:43+00:00",
-      "summary": "Inverex Xio Fleet Financing via Faysal Bank&nbsp;&nbsp;Auto Power",
+      "symbol": "AIRLINK",
+      "title": "AIRLINK Share Price Today - Air Link Communication Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqUklqSkNMd0ZQWWRneG4yazhvcUFjeFBIdFpYVHVadmdlV2NwMk52NF9pRk5LaDBieVJzNGxQcTdKN2I2MGJsU25QRGdIcDFuUFJPSERxdkFSdw?oc=5",
+      "published": "2026-12-11T19:03:29+00:00",
+      "summary": "AIRLINK Share Price Today - Air Link Communication Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
       "symbol": "_macro",
-      "title": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
-      "url": "https://www.brecorder.com/news/40452991/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says",
-      "published": "2026-12-10T14:50:33+05:00",
-      "summary": "WASHINGTON: The hacking group ShinyHunters stole data on more than 100,000 people when it broke into the FBI earlier this year, including sensitive material on officials across all three branches of government, a US lawmaker said on Thursday.\nUS Representative Jamie Raskin, a Maryland Democrat, said in a letter that the stolen material included “security clearance investigation materials” on White",
+      "title": "Rupee records gain against US dollar",
+      "url": "https://www.brecorder.com/news/40453179/rupee-records-gain-against-us-dollar",
+      "published": "2026-12-11T18:50:08+05:00",
+      "summary": "PKR vs USD Exchange Rate Chart\n    \n    \n    \n    \n        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');\n\n        #pkr-chart-embed {\n            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif;\n            max-width: 1000px;\n            width: 100%;\n            margin: 24px auto;\n    ",
       "source": "Business Recorder"
     },
     {
       "symbol": "_macro",
-      "title": "Bank Makramah shareholders to get 49% additional shares under scheme",
-      "url": "https://www.brecorder.com/news/40452990/bank-makramah-shareholders-to-get-49-additional-shares-under-scheme",
-      "published": "2026-12-10T14:43:42+05:00",
-      "summary": "Eligible shareholders of Bank Makramah Limited (BML) will receive approximately 49 additional ordinary shares for every 100 shares held, following the Islamabad High Court’s approval of the bank’s reorganisation scheme.\nThe listed bank disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on Thursday.\n“For the benefit of shareholders and other market participants, we would fur",
+      "title": "Pakistan, US discuss counterterrorism as Naqvi warns of 25 terror groups in Afghanistan",
+      "url": "https://www.brecorder.com/news/40453189/pakistan-us-discuss-counterterrorism-as-naqvi-warns-of-25-terror-groups-in-afghanistan",
+      "published": "2026-12-11T18:43:47+05:00",
+      "summary": "Pakistan and the United States have discussed strengthening counterterrorism and internal security cooperation, with Interior Minister Mohsin Naqvi warning that 25 terrorist organisations, including the banned Balochistan Liberation Army (BLA) and Tehreek-e-Taliban Pakistan (TTP), are operating in Afghanistan.\nThe issue came under discussion during a meeting between Naqvi, Minister of State for In",
       "source": "Business Recorder"
     },
     {
-      "symbol": "_macro",
-      "title": "Meta loses fight in EU data dispute, court confirms EU regulatory power",
-      "url": "https://www.brecorder.com/news/40452989/meta-loses-fight-in-eu-data-dispute-court-confirms-eu-regulatory-power",
-      "published": "2026-12-10T14:40:36+05:00",
-      "summary": "BRUSSELS: Meta Platforms lost its challenge on Thursday against EU regulator demands for information in two antitrust investigations into the US social media giant as Europe’s top court confirmed the broad scope of EU regulatory powers.\nThe European Commission had asked for information related to Meta’s Facebook social network and online classified ads in a case that subsequently resulted in a €79",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "ADB approves $500 million credit-enhancement support for India's infrastructure bonds",
-      "url": "https://www.brecorder.com/news/40452988/adb-approves-500-million-credit-enhancement-support-for-indias-infrastructure-bonds",
-      "published": "2026-12-10T14:36:03+05:00",
-      "summary": "MUMBAI: The Asian Development Bank has approved a $500 million facility to support a partial credit-enhancement facility offered by India’s National Bank for Financing Infrastructure and Development (NaBFID), the multilateral agency said on Thursday.\nNaBFID’s partial credit-enhancement facility is a government-backed programme designed to help infrastructure projects and companies raise longer-ter",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "_macro",
-      "title": "PM Shehbaz reaffirms commitment to human rights, highlights new legislation",
-      "url": "https://www.brecorder.com/news/40452987/pm-shehbaz-reaffirms-commitment-to-human-rights-highlights-new-legislation",
-      "published": "2026-12-10T14:15:35+05:00",
-      "summary": "Prime Minister Shehbaz Sharif on Thursday reaffirmed Pakistan’s commitment to protecting fundamental human rights, ensuring equality and safeguarding human dignity, highlighting recent legislative and institutional measures aimed at protecting vulnerable groups.\nIn his message on International Human Rights Day, observed on December 10, the prime minister said the government remained committed to t",
-      "source": "Business Recorder"
-    },
-    {
-      "symbol": "PSO",
-      "title": "PSO Stock Discussion and Investor Sentiment - Pakistan State Oil Company Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwTHlxS1pJMUxMbkdmZDd5WHUwTTIwb2MyLXlsWUgyRjdGRXIwT09STzdocE1DMm5mNlE4TkNZVkh1ay1Md0RDLXdUeVdlcVhTeHlRWjZKMjBZTHc?oc=5",
-      "published": "2026-12-10T14:08:30+00:00",
-      "summary": "PSO Stock Discussion and Investor Sentiment - Pakistan State Oil Company Ltd&nbsp;&nbsp;Investify",
+      "symbol": "LUCK",
+      "title": "LUCK Technical Analysis - Lucky Cement Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZUU1JbXhLOEVGMzJ3TVB6YzJRcGttcWk1TXZtMDl4dXZqcWRKRDdraWpldXJiVVg4MXRockJuMG91eERjZzMyczdsRUNtOEhYOTdhblNUUlplTjJu?oc=5",
+      "published": "2026-12-11T18:33:43+00:00",
+      "summary": "LUCK Technical Analysis - Lucky Cement Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
       "symbol": "_macro",
-      "title": "China stocks rise as tighter US tech curbs intensify bets on local chipmakers",
-      "url": "https://www.brecorder.com/news/40452986/china-stocks-rise-as-tighter-us-tech-curbs-intensify-bets-on-local-chipmakers",
-      "published": "2026-12-10T14:04:28+05:00",
-      "summary": "SHANGHAI: China stocks rose on Thursday as investors shrugged off US rate hikes and intensified bets on local chipmakers after Washington prepared to tighten tech curbs against Beijing.\nThe rebound adds to signs of stabilisation after the Chinese government unveiled a series of measures to steady sinking share prices.\nThe blue-chip CSI300 Index and the Shanghai Composite Index both climbed 0.5%. H",
+      "title": "Skywatchers in Pakistan may catch shooting stars on Dec 13–14",
+      "url": "https://www.brecorder.com/news/40453188/skywatchers-in-pakistan-may-catch-shooting-stars-on-dec-13-14",
+      "published": "2026-12-11T18:30:50+05:00",
+      "summary": "The annual Geminids meteor shower, one of the brightest celestial displays of the year, is expected to peak over Pakistan on the nights of December 13 and 14, offering skywatchers an opportunity to observe shooting stars, the Space and Upper Atmosphere Research Commission (SUPARCO) said on Friday.\nThe meteor shower remains active from December 4 to 17, with up to around 150 meteors per hour potent",
       "source": "Business Recorder"
     },
     {
-      "symbol": "PRL",
-      "title": "PRL Stock Discussion and Investor Sentiment - Pakistan Refinery Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yZlZiRGlyX1REejgzZ3FLclF6aU1EeHY2VVVtVVhVRGMwWHVacnk1QW9XcFQxWXZSUGwxcTBMd0Z2TUNDT0piMlNycE5NZTk5ZzRCX2plX3lVazA?oc=5",
-      "published": "2026-12-10T13:38:16+00:00",
-      "summary": "PRL Stock Discussion and Investor Sentiment - Pakistan Refinery Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
+      "symbol": "_macro",
+      "title": "Adani Enterprises closes subscription for 3-5 year public bonds as issue gets oversubscribed",
+      "url": "https://www.brecorder.com/news/40453187/adani-enterprises-closes-subscription-for-3-5-year-public-bonds-as-issue-gets-oversubscribed",
+      "published": "2026-12-11T18:10:08+05:00",
+      "summary": "MUMBAI: India’s Adani Enterprises closed subscriptions for its fourth public bond issue on Friday within three days of opening, after receiving bids exceeding the offer size, two merchant bankers said.\nThe Adani Group flagship offered three- and five-year bonds with a base size of 5 billion rupees and a greenshoe option of an equal amount.\nThe company has received bids worth 17.87 billion rupees, ",
+      "source": "Business Recorder"
     },
     {
-      "symbol": "KEL",
-      "title": "Power cuts hit Karachi businesses as senator questions K-electric - 24 News HD",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcUNkYk82UkdKajV2WXY3bnZJWTdURTJZUWM1Y29xVmNSWHZxdG01djBlbnhGZHNFMHZJamRyellHUUZ3aDlVRi13X3R5ZFNtYzJXVmhidmlxVDhPOERXRTBFWDBRcmpHbENfVGxEUzUyNGFKTFV2MEM4dHlpRExYWHFPTzdKVXdlMVgyV2p3YnZsU2t2RW9NX3lqRHk2OUE?oc=5",
-      "published": "2026-12-10T12:12:00+00:00",
-      "summary": "Power cuts hit Karachi businesses as senator questions K-electric&nbsp;&nbsp;24 News HD",
-      "source": "google_news_rss"
+      "symbol": "_macro",
+      "title": "Reliance to pay $1.8 billion to settle gas dispute with India",
+      "url": "https://www.brecorder.com/news/40453186/reliance-to-pay-18-billion-to-settle-gas-dispute-with-india",
+      "published": "2026-12-11T18:07:31+05:00",
+      "summary": "NEW DELHI: India’s Reliance Industries will pay $1.8 billion to the government to settle a decade-long dispute over gas migration from fields operated by state-owned Oil and Natural Gas Corp, the company said on Friday.\nReliance said in a stock exchange filing it would pay 163.71 billion rupees ($1.77 billion) in two equal instalments, the first in December and the second in April 2027, to settle ",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Mike Tyson defeats lawsuit alleging he ditched deal in order to fight Jake Paul",
+      "url": "https://www.brecorder.com/news/40453183/mike-tyson-defeats-lawsuit-alleging-he-ditched-deal-in-order-to-fight-jake-paul",
+      "published": "2026-12-11T17:59:41+05:00",
+      "summary": "LONDON: Mike Tyson defeated a lawsuit on Friday accusing the former heavyweight champion of breaking off a promotion deal in order to fight influencer-turned-boxer Jake Paul.\nCyprus-registered Medier sued Tyson and his company Tyrannic at London’s High Court over a $2 million deal signed in January 2024 to promote online casino and betting company Rabona.\nTyson terminated the deal in March 2024 an",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Harry and Meghan among millions whose passport data may have been breached",
+      "url": "https://www.brecorder.com/news/40453182/harry-and-meghan-among-millions-whose-passport-data-may-have-been-breached",
+      "published": "2026-12-11T17:48:49+05:00",
+      "summary": "LONDON/LAGOS: Britain said on Friday it was urgently investigating a potential breach of British nationals’ data after security flaws in immigration systems across six countries exposed records linked to Prince Harry, Meghan and millions of other travellers.\nThe vulnerabilities, disclosed by independent security researcher Eaton Zveare on Thursday and since fixed, could have allowed unauthorised u",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Communication services, financial stocks lift Sri Lankan shares higher",
+      "url": "https://www.brecorder.com/news/40453181/communication-services-financial-stocks-lift-sri-lankan-shares-higher",
+      "published": "2026-12-11T17:45:09+05:00",
+      "summary": "Sri Lankan shares closed higher on Friday, lifted by communication services and financial stocks.\nThe CSE All-Share index settled 0.46% higher at 20,967.19 points.\nWireless telecommunication services company Dialog Axiata and banking firm Commercial Bank of Ceylon were the top lifts on the index, up 32.38 index points and 9.08 index points, respectively, on the day.\nTotal trading volume fell to 85",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Emaar boosts Dubai index; Abu Dhabi falls on IHC weakness",
+      "url": "https://www.brecorder.com/news/40453180/emaar-boosts-dubai-index-abu-dhabi-falls-on-ihc-weakness",
+      "published": "2026-12-11T17:41:57+05:00",
+      "summary": "Dubai stocks closed higher on Friday, led by gains in real estate and telecom shares, while Abu Dhabi bucked the trend as energy and conglomerate stocks dragged the index lower.\nDubai’s main index settled 0.6% higher on Friday, close to a 21-year high despite trading in negative territory for most of the session, helped by a 1.8% rise in blue-chip developer Emaar Properties and a 4% surge in Emira",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Modi to seek trade deal in Canada as Carney skips rally and Sikhs plan protests",
+      "url": "https://www.brecorder.com/news/40453178/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests",
+      "published": "2026-12-11T16:34:26+05:00",
+      "summary": "OTTAWA: Indian Prime Minister Narendra Modi arrives in Toronto on Friday for his first official visit to Canada in more than a decade, as he and counterpart Mark Carney hope to finalize a trade deal and rebuild their countries’ relationship.\nModi’s two-day trip to Toronto and Ottawa follows Carney’s travels to India this year, when the two leaders began talks on a trade agreement and reset ties fo",
+      "source": "Business Recorder"
     },
     {
       "symbol": "FFC",
       "title": "FFC Stock Discussion and Investor Sentiment - Fauji Fertilizer Company Ltd - Investify",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtYllzZnRKUG9kQ0huUmd2c2oybi15T0tOeDV4REZrWk1ibHBsZmt4ckQtejJadVZQQXhjS0hGSW1tX0tKVmtIWnoycWFQSmJJTTBwM3lJWEgyMzg?oc=5",
-      "published": "2026-12-10T10:54:02+00:00",
+      "published": "2026-12-11T16:04:52+00:00",
       "summary": "FFC Stock Discussion and Investor Sentiment - Fauji Fertilizer Company Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "ENGROH",
-      "title": "ENGROH Share Price Today - Engro Holdings Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EUzdyY2NGcTFXMkJQYVEyVS1qTzk2VlpuXzFYdXFENG80WWxRblR0bUtLQU9fTjJYLXRwMDJ5ZTVDRldfTWROTVVaVmk5SkN4N3dWemZZbUI?oc=5",
-      "published": "2026-12-10T10:34:00+00:00",
-      "summary": "ENGROH Share Price Today - Engro Holdings Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "PIBTL",
-      "title": "PIBTL Company Announcements - Pakistan International Bulk Terminal Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tZEZZN1NuVExTRGFpRXhJaVVDZS01WnZ4dDlMUGZ6SnJROWVFOXhrQ2wtN21qOGxDd19xcThJay1ZU0pDSXRvUmZiQUNBZXRpYVlEdVJkU3o0YkhvX3BaUFpn?oc=5",
-      "published": "2026-12-10T10:19:28+00:00",
-      "summary": "PIBTL Company Announcements - Pakistan International Bulk Terminal Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables Expands Solar Capacity to 4.2MW, Reduces Dependence on Grid Electricity - Energy Update",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2MtbmlIaEVBUzFiZVdCWGRqb1JTVjczNjVUejIyU3k5MlBJeklKMnpRWVhlRFk2WDU2MmYyTUVWVHpwNE5nZTRJRm52bUFRajhCM3B4U0hEX19QMnpJN2dLZnBUMmFXZHhWMlo0QlBNN0lkTnRaM1VkQnp3bDZqcUE0dF96aUE0bFNGSDk4dDlSVFdhaXRkaGh6Z0pseFpMT0FvX3hteVFfaWY5cHlDMjY4cndGdw?oc=5",
-      "published": "2026-12-10T10:19:04+00:00",
-      "summary": "Fast Cables Expands Solar Capacity to 4.2MW, Reduces Dependence on Grid Electricity&nbsp;&nbsp;Energy Update",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "WAVES",
-      "title": "WAVES Share Price Today - Waves Corporation Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQNndnMEVpYUVVOHBMODlsMF9pNUQxZDhpdTlBT3ZQTXJ2enBNQ1lLS3h2WXNrUkhXVVltZ0l5SUwzOENpVFgzdlZuS3kyZDJwUU82eGtLaw?oc=5",
-      "published": "2026-12-10T10:13:54+00:00",
-      "summary": "WAVES Share Price Today - Waves Corporation Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "OGDC",
-      "title": "OGDC Discovers Gas and Condensate at Bitrism North West-1 Well - Bloom Pakistan",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOWJIODFzYkNjT21RSm1MY3VFMjV4d3owVVNmanJScDRZMHVlS0JCRUpTcFN0NmpLUmFfdW9DZ2h5OFdfU1lwbmc2TDlXOVR2WVNkZTV0Z0NHb1dpN21zN081M2IxSGRsTWlzX1FManA2YUxzNUY3TkliUlVFS3FwY2pTVHRzY0h2bklzcUQ1cURYSGc?oc=5",
-      "published": "2026-12-10T10:12:22+00:00",
-      "summary": "OGDC Discovers Gas and Condensate at Bitrism North West-1 Well&nbsp;&nbsp;Bloom Pakistan",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "ENGROH",
-      "title": "ENGROH Stock Discussion and Investor Sentiment - Engro Holdings Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVllTYUJVNUo3cGFoVEd3NU1QY1VYbkh2WGxIV2FObkk1dlJDU0p1bENKRk5rZnh2SnJubTRhZWRFcDlOUkloNllKYjVBTXQ3U3F4SXBBcU9EX1lSeTh3?oc=5",
-      "published": "2026-12-10T09:53:51+00:00",
-      "summary": "ENGROH Stock Discussion and Investor Sentiment - Engro Holdings Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "SNGP",
-      "title": "Sui Northern Gas Pipelines Limited shares recording of corporate briefing session - Investify",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lV283Wlk2b3RIdmtjdlpJWDVtWk5PRWhiMFkya0JyY25fa1pGaGc4ZzVLRnFGaGxlYzg2WV8wYjByTjlWeVB6S1pnMzUzZExTVDhJMlkySWVRM3oxMXR0ajJFOHpzajNEeXZCMVhPUQ?oc=5",
-      "published": "2026-12-10T09:51:00+00:00",
-      "summary": "Sui Northern Gas Pipelines Limited shares recording of corporate briefing session&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "OGDC",
-      "title": "OGDC Share Price Today - Oil and Gas Development Company Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uenBldElkOUE2b2VKRWFWaER1bS1IeHRKYURFdzA4a2R4NS1XWW9XNW1fVmVlbFFZNl83R0tVRm8yNWZKVGc4Q3pjZUFlZG1iM0M5Q3lR?oc=5",
-      "published": "2026-12-10T09:35:56+00:00",
-      "summary": "OGDC Share Price Today - Oil and Gas Development Company Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "_macro",
-      "title": "PM Shehbaz tells SIFC to speed up industrial growth",
-      "url": "https://www.dawn.com/news/2050245/pm-shehbaz-tells-sifc-to-speed-up-industrial-growth",
-      "published": "2026-12-10T09:10:20+05:00",
-      "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif on Wednesday gave the Special Investment Facilitation Council (SIFC) and the Ministry of Planning 15 days to dev­elop a strategy to accelerate industrial growth and attract greater domestic and foreign investment to the country.\nPresiding over a high-level me­­eting on industrial expansion, in­­vestment promotion and econo­mic reforms, the prime minister st",
-      "source": "Dawn Business"
-    },
-    {
-      "symbol": "NRL",
-      "title": "NRL Company Announcements - National Refinery Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GMVBGZ1RFaGtyVUlIZTFFVlo3N29FZnp3UkU4ZEwyNkFCZVRXUFJxUlNTX1hxX2NCTHlNdzVGc3FYY2c0TWpOMU1YZGN5dWhKdkVoQUp0N1JKNkp4a0Jj?oc=5",
-      "published": "2026-12-10T08:45:59+00:00",
-      "summary": "NRL Company Announcements - National Refinery Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "PAEL",
-      "title": "PAEL Stock Discussion and Investor Sentiment - Pak Elektron Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2NXhrS0VXS1F2OWxYSjVONTdnc1U0amh4MElwNUlZZ0k3YnhmckdQTVJaMzF4LVZSTW5YR3FpWERCTGNhaTF0NFJUazBSRHhrelN5T1NnbkFvcGcw?oc=5",
-      "published": "2026-12-10T08:40:43+00:00",
-      "summary": "PAEL Stock Discussion and Investor Sentiment - Pak Elektron Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "PPL",
-      "title": "PPL Competitors - Pakistan Petroleum Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PSlN0c0QwM3pPSGxaVW4yX3BuMkFKTWhjRW9tY0UxYjNCdTVxYmlpbDJhbEtrOEtxbGFJQVdyeGdRRXNiLXY5d21SNFVEaV94U3JJUndodlEtQk52?oc=5",
-      "published": "2026-12-10T08:39:33+00:00",
-      "summary": "PPL Competitors - Pakistan Petroleum Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FABL",
-      "title": "Faysal Bank board meeting on Budget 2027 remains in progress - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11UUcycVJoemJiOEJxNm1BandWMS1WXzBYZWs3NVRjSHN3YktTQjRmRDZVN09qLWdWM1VEN0VXQk9rWGIwQnljRnNsdmlfay1mb1NEbF90TXB4Sk9iUm1rYzhnVDR4V2dHQnc?oc=5",
-      "published": "2026-12-10T08:21:00+00:00",
-      "summary": "Faysal Bank board meeting on Budget 2027 remains in progress&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "_macro",
-      "title": "US Fed raises interest rates despite Trump pressure",
-      "url": "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure",
-      "published": "2026-12-10T08:00:53+05:00",
-      "summary": "WASHINGTON: US Federal Reserve policymakers raised interest rates on Wednesday to combat spiking prices, in defiance of intense pressure from President Donald Trump, and signalled at least two more rate hikes to come.\nThe 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4.00 and 4.25 per cent, citing “elevated” inflation and saying the rate ",
-      "source": "Dawn Business"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Honda bikes face delivery delays, premiums despite record output",
-      "url": "https://www.dawn.com/news/2050276/honda-bikes-face-delivery-delays-premiums-despite-record-output",
-      "published": "2026-12-10T07:59:38+05:00",
-      "summary": "",
-      "source": "Dawn Business"
-    },
-    {
-      "symbol": "CPHL",
-      "title": "CPHL Stock Discussion and Investor Sentiment - Citi Pharma Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GS2dpUHpGSlk3c3ppdDlWTUpHdHlNN19KYm1TTTJWeFJvUG13anFGNFpWeWpJLUh2QXFjWDhWSmJia3JkMkxZN29BcFppSUh4Slk4ZlJRM1lEOGdN?oc=5",
-      "published": "2026-12-10T07:53:08+00:00",
-      "summary": "CPHL Stock Discussion and Investor Sentiment - Citi Pharma Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Returns on T-bills increase as govt raises Rs998 billion in auction",
-      "url": "https://www.dawn.com/news/2050274/returns-on-t-bills-increase-as-govt-raises-rs998-billion-in-auction",
-      "published": "2026-12-10T07:45:33+05:00",
-      "summary": "",
-      "source": "Dawn Business"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Khushhali Microfinance Bank Ltd becomes UBL subsidiary",
-      "url": "https://www.dawn.com/news/2050222/khushhali-microfinance-bank-ltd-becomes-ubl-subsidiary",
-      "published": "2026-12-10T07:39:49+05:00",
-      "summary": "KARACHI: Khushhali Microfinance Bank Ltd (KMBL) has completed a Rs20 billion rights issue, with United Bank Ltd (UBL) subscribing to the entire amount.\nAs a result of the rights issue, UBL’s shareholding in KMBL increased from approximately 27.8 per cent to approximately 99 per cent, making KMBL a subsidiary of UBL.\nKMBL had been facing severe financial challenges over the last few years, with acc",
-      "source": "Dawn Business"
-    },
-    {
-      "symbol": "_macro",
-      "title": "Stocks recover after political uncertainty eases",
-      "url": "https://www.dawn.com/news/2050221/stocks-recover-after-political-uncertainty-eases",
-      "published": "2026-12-10T07:33:23+05:00",
-      "summary": "KARACHI: The Pakistan Stock Exchange (PSX) ended its two-session downturn on Wednesday after a joint sitting of parliament extended governor’s rule in Khyber Pakhtunkhwa by another two months.\nThe move eased fears of political uncertainty sparked by talks over a referendum on the creation of new provinces, although equity investors remained cautious.\nTopline Securities Ltd said the index traded in",
-      "source": "Dawn Business"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables discloses solar capacity expansion from 3.1 MW to 4.2 MW - UrduPoint",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVzFBaUFoUkJnWjQ1NUhLQXBlSFl6UHZlUE93LWxUUDVPRE9YWFA5MTBVNTh3ZmFqcS0tZWZOa2R2UHZFa2QwN0QzZ0I4ZlA1ZmpJOC1DLVpsdEptekJGTm9yOTFYQ2JUc1ZkekVmOTJJUWdjalR4c2dzVjF3SThOenk0MHF1bndCdXFvWEs0RzBZX01NZjhOdUV3?oc=5",
-      "published": "2026-12-10T07:32:07+00:00",
-      "summary": "Fast Cables discloses solar capacity expansion from 3.1 MW to 4.2 MW&nbsp;&nbsp;UrduPoint",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "HUBC",
-      "title": "HUBC Stock Discussion and Investor Sentiment - Hub Power Company Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZTB3YTVxb1drNVJUYUlOb19QaE9ocUg5OXR5Tk1zWnVlZzJBcVV5VHhxMzhGT2lQNTRaSkUxRVplZC1hNlhZMnZVWDFQM2tJRXJ1bmtnSjlCSUpP?oc=5",
-      "published": "2026-12-10T07:04:59+00:00",
-      "summary": "HUBC Stock Discussion and Investor Sentiment - Hub Power Company Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables expands solar power capacity to 4.2MW in push to reduce energy costs - Profit by Pakistan Today",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZG82dUIwUkZqdGlwbDhkSHFHMl9DMy02UWNqX1F5dXExSUhob2ZGaElMSlp2Q05vMXZWLWxoSzVILXZBdkxONTAwSW80aDVfbTRkV2dkcnZObXBmY19POVhxTlM3Y05KY1ZJaEVsNTdyaVpGY0loRnFIanlISTA3ZE12TEprdmhLNGt4QmhxNUdvcnoyMHdhMUdhc3VpaHh0Qkk4M0NEWjFMRzlDcHNDQWlnUmQzX2dlZXc5U0g3bi0xSjhX?oc=5",
-      "published": "2026-12-10T07:00:30+00:00",
-      "summary": "Fast Cables expands solar power capacity to 4.2MW in push to reduce energy costs&nbsp;&nbsp;Profit by Pakistan Today",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables expands solar power capacity to 4.2MW in push to reduce energy costs - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1pEMkJiX1ZYbE92STR5Y2FlWlNfZGRpMW9oMUpWRTAzdDZPa2szZGhFQXlBQXRUR3dFbmNZWWxsMW0xbTFkTFNBczdua3Jxd2I3bHdMVTQ4ZVBPUTBHZmNoc2lMOVVhT3JXOVpUYkQtZkVqUFFtT2pZZXVNLWUtZ2hyd0gxTjdxRHg3Rnk1ekh1SFVYLUl0TmFpSHphaUp1OWR5d19yUkNmbnJXaXpaOTVhVWhnMXl5VDNBc0wtSEo?oc=5",
-      "published": "2026-12-10T06:58:49+00:00",
-      "summary": "Fast Cables expands solar power capacity to 4.2MW in push to reduce energy costs&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "MLCF",
-      "title": "MLCF Stock Discussion and Investor Sentiment - Maple Leaf Cement Factory Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81OG8yODlBdDJqRjZBaklsLXVEOXZnY0VjUlZMVjVtSG9wUmNnazhucnY4Z0hqTlgwVFdLc3M2OXlPTktUVFBYbkZIMUEzSXMtMFVnQ3NJYTJrMlg0?oc=5",
-      "published": "2026-12-10T06:50:56+00:00",
-      "summary": "MLCF Stock Discussion and Investor Sentiment - Maple Leaf Cement Factory Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "NML",
-      "title": "NML Stock Discussion and Investor Sentiment - Nishat Mills Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95SjFSUUpHVFR2SHhDM3d2YzR4YWg5UE1xdDRzUG5iQjZhT1JEUEEyaWlUMTN5U1JoRjhhWW5XY2JLelhkWDdsZDZTM3VxcjJRMlpqbnFTLTl3clU?oc=5",
-      "published": "2026-12-10T06:37:02+00:00",
-      "summary": "NML Stock Discussion and Investor Sentiment - Nishat Mills Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "SYM",
-      "title": "SYM Stock Discussion and Investor Sentiment - Symmetry Group Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01X1JCblhWVE5hZmFRS0c3Y1hWdnh4aEFlSzJqekhodEFNQTVGYnpJZnZEZXVTdHdDbnpjVzA4VjNPX2NBVUM5Qk1LSnhFV3hzT0J0STc0enhoMkk?oc=5",
-      "published": "2026-12-10T06:32:51+00:00",
-      "summary": "SYM Stock Discussion and Investor Sentiment - Symmetry Group Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "PRL",
-      "title": "Pakistan refinery margins fall 28% to $11.8 per barrel - Investify",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVhLcjFhdk5WOG5sYUdhZ2EtcDdfeGpvYXlMSG5vTm8wWTZ3TlpmVTBjSmxaazJ5a1hfQ3NhOFN5U25UbmQ5YkdCNC1wS1N2ZXR3WC0yRV91RTY3c0g1VTgwOEs2cS1YRGxYaVlzVnpYNFlRR2RfaFBWYzFYbHlUZ3NLLXg0dk91LTlfQnhOYkhvVlV1ZVVDMy1lbw?oc=5",
-      "published": "2026-12-10T06:30:00+00:00",
-      "summary": "Pakistan refinery margins fall 28% to $11.8 per barrel&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables commissions additional 1.1MW solar system at Lahore plant - Investify",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd01wVTQ5YWtIeFZNN3VpN05mVUk3MEFsRV9UaDFrNTVGV1BSclFRRzVjTTVsQ1pqTkFCdGZBYVU4OTBkNkhhUUFZdENoUVFTWklLaTRDS0MtQ1NlN040UU9GdnFqZ1lQVFV4S3F5Zlhralh0SEhIa25qOG5HbWxPaV9lWWcyMDVMWDZla1RfenZMSG9Ub0p2Zkl5eFdUNVQ5cFJZVFlPWUdQV2dZT2pmYjF3?oc=5",
-      "published": "2026-12-10T05:24:11+00:00",
-      "summary": "Fast Cables commissions additional 1.1MW solar system at Lahore plant&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables commissions additional 1.1MW solar system at Lahore plant - Mettis Global",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcVlSRXY4YUxoZmVNMVpoakdIQ3lwNXVkNVdZMDBfQmJfZXdjOU9VLUUza3ZHNzl5M2JOOHVxQmZuWklCeGNmQnZnaUJJWDJWeGhnUzA1UF81QWVpSnZoM3NPYnFpTEZSZ05OZFAzcGhibWpuN0dWa2E1aGYxNHJGSEp4a0hDTlIxWElJRHpSaEdMMHE5SjdieHVOc0I0RXlOaVE?oc=5",
-      "published": "2026-12-10T05:19:00+00:00",
-      "summary": "Fast Cables commissions additional 1.1MW solar system at Lahore plant&nbsp;&nbsp;Mettis Global",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables raises solar capacity to 4.2 MW, cuts grid dependence - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdlBoaE5DS0tBT0RSbWxLakN3alBxZHNUOWduMEV2MS1KM2NvN0Y2QWhZQV9FSm1fd3RhY3kwZDUzbHM0QXRnY3h3d1JVSlo3eFB3dHVJY1FoZktrdkNkbWdPYmV4VVZINmxhOS1jeG5qcEJxNF9VZGxLOEd1YTNJazNXendabGhXR3I5RkN0RWYxLW1QWVdvNmxyd2gxcHNwRnRfQVRaRmRsTE0?oc=5",
-      "published": "2026-12-10T05:16:46+00:00",
-      "summary": "Fast Cables raises solar capacity to 4.2 MW, cuts grid dependence&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables raises solar capacity to 4.2 MW, cuts grid dependence - Business Recorder",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtQW90RERPSmpRUWY1ZFIxVnN1RnhucnhhUmlsTHQ1dXVHVUlyanNrSk1vSVdQeVo1RDRqQ0Z1dWd1RUJqX3J1SzZQRWhwUkRr0gFWQVVfeXFMUGdYUl9SUWpwVElnRUpCZzNoNDEydDQ1aDBWSGljNjAyWDV3YmI0eHNGeXlFTlgyVTBBNXZ4eVFtT0hOcDVablkzaS01Ym5leUJvajFhZVE?oc=5",
-      "published": "2026-12-10T05:16:46+00:00",
-      "summary": "Fast Cables raises solar capacity to 4.2 MW, cuts grid dependence&nbsp;&nbsp;Business Recorder",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "OGDC",
-      "title": "OGDC Company Announcements - Oil and Gas Development Company Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80c0dmTXVkWXRvQjRuakd3MWhjVkhRc0JxSEVsZzJTdEVncmRWRE1yTXhBallGVUtFMWZvMjlCdmY0aXE4RE16QjNVczBwU29wT0lEZERSSlZwbVhra1BNbA?oc=5",
-      "published": "2026-12-10T05:05:26+00:00",
-      "summary": "OGDC Company Announcements - Oil and Gas Development Company Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FABL",
-      "title": "FABL Share Price Today - Faysal Bank Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVExZR3k1WmpWZGVZZ0lCZnEweWdwZ2tzWkQxNWtfaDVqc3l3RzBXc2RaTVFPVHQ5YWFNVU1mNmhMSVQyZHpsZ2NWTWtGVW01S3dvTDRB?oc=5",
-      "published": "2026-12-10T05:02:37+00:00",
-      "summary": "FABL Share Price Today - Faysal Bank Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "FCL",
-      "title": "Fast Cables increases installed solar capacity from 3.1 MW to 4.2 MW - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wTExSS2tJRzc2S3A1cmFYSjBjanBYeEVnckI0Z1NlRHpmd2x3WWFSSnFYMk43RHRoVUIzZUNtVEJNY2d6aldLOU1LUTJoYTdxYk1wZDMyUVVjU0lLbkNHaWx3dXAwQV9r?oc=5",
-      "published": "2026-12-10T05:01:00+00:00",
-      "summary": "Fast Cables increases installed solar capacity from 3.1 MW to 4.2 MW&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "CPHL",
-      "title": "CPHL Share Price Today - Citi Pharma Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNUENCWV9ndkJSSlRjUTlSLXZncW1XRi1Wd0dPczFSWFI5eHJQbmdmdXE2V2xJZDE1dEFReWI1bjEyN1o4SktZeWN1aWl6cGZWcDRoTTh3?oc=5",
-      "published": "2026-12-10T04:02:08+00:00",
-      "summary": "CPHL Share Price Today - Citi Pharma Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "SYS",
-      "title": "SYS Stock Discussion and Investor Sentiment - Systems Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FQnNWY1paLVV2TDdFblFZc09yel9heUN3TWJyOF9zbmZUMUkyYlR0cWo3R2hHMEh3YjVhSGFqYzNGeWJrU3Y2b2hsbGpoclp6aFdET1lOSk02M2c?oc=5",
-      "published": "2026-12-10T03:18:58+00:00",
-      "summary": "SYS Stock Discussion and Investor Sentiment - Systems Ltd&nbsp;&nbsp;Investify",
-      "source": "google_news_rss"
-    },
-    {
-      "symbol": "MEBL",
-      "title": "MEBL Technical Analysis - Meezan Bank Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZN0tIQXVLSEMtOTlBX3QyS3ExM25vWlRZdTMyWTVUVVJhTmFpTmhIRHBZSWNqU1M3akRncHBuOGxTd0l1dWdCaVl4aHhhQjM0WGtHOVAzeTBhdTE4?oc=5",
-      "published": "2026-12-10T02:54:30+00:00",
-      "summary": "MEBL Technical Analysis - Meezan Bank Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
       "symbol": "LUCK",
       "title": "LUCK Stock Discussion and Investor Sentiment - Lucky Cement Ltd - Investify",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVGNKWXZNLUYtTW1ZYkhfbEo1SDlaV0RCbnNwZ09oR0ZzeHVVUE1ielNNMVVTbUstUjhEc3FydmhNTU56akZmWnE2MUZTTUlxRkVWamkxLVVHY3lL?oc=5",
-      "published": "2026-12-10T02:38:46+00:00",
+      "published": "2026-12-11T16:04:37+00:00",
       "summary": "LUCK Stock Discussion and Investor Sentiment - Lucky Cement Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Palm posts second weekly loss as stockpile fears weigh",
+      "url": "https://www.brecorder.com/news/40453177/palm-posts-second-weekly-loss-as-stockpile-fears-weigh",
+      "published": "2026-12-11T15:59:13+05:00",
+      "summary": "KUALA LUMPUR: Malaysian palm oil futures were flat on Friday and posted a second straight weekly loss, as concerns over high stockpiles and softer export demand outweighed expectations of lower output in early 2027.\nThe benchmark palm oil contract for February delivery on the Bursa Malaysia Derivatives Exchange fell 0.54% this week. The contract gained 1 ringgit, or 0.02%, to 4,263 ringgit ($1,024",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Zverev and Rybakina named 2026 world champions by governing body",
+      "url": "https://www.brecorder.com/news/40453176/zverev-and-rybakina-named-2026-world-champions-by-governing-body",
+      "published": "2026-12-11T15:55:55+05:00",
+      "summary": "Global governing body World Tennis on Friday named Alexander Zverev and Elena Rybakina as its world champions of 2026 after they won two Grand Slams each this year and finished the season at the top of the men’s and women’s rankings.\nGermany’s Zverev ended his long wait for Grand Slam success at the French Open before winning his second major at the US Open. He also reached the final at Wimbledon\n",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Indian shares log weekly gains as lower crude offsets US rate woes",
+      "url": "https://www.brecorder.com/news/40453175/indian-shares-log-weekly-gains-as-lower-crude-offsets-us-rate-woes",
+      "published": "2026-12-11T15:47:55+05:00",
+      "summary": "Indian shares recovered from a muted start on Friday to extend their weekly gains, as a drop in oil prices helped offset concerns that US interest rates could remain higher for longer.\nThe resilience contrasted with broader weakness across Asia, where markets slid on renewed worries over AI financing and the continuing unwinding of the global AI trade.\n“Indian markets have defied Asia’s selloff as",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "SNGP",
+      "title": "SNGP Share Price Today - Sui Northern Gas Pipelines Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZG9XSU9jSlpZZl9MODJRWE9oQVhnSlJ0ZUxJd2hpSmFFenJDRzAwcGZxRDRoV1EtTVhBNmdiaW0zdzliUTdGQkU2MXIzRWVNS3doOXp3?oc=5",
+      "published": "2026-12-11T15:19:39+00:00",
+      "summary": "SNGP Share Price Today - Sui Northern Gas Pipelines Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows",
+      "url": "https://www.brecorder.com/news/40453174/indian-rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows",
+      "published": "2026-12-11T15:11:48+05:00",
+      "summary": "MUMBAI: The Indian rupee ended stronger on Friday and for the week as oil prices extended their fall below $90 per barrel and lingering worries over globally crowded AI trades drew foreign inflows into local equities.\nThe Indian rupee closed at 92.42, up 0.4% from its previous closing level and 0.6% on the week.\nBrent oil prices fell nearly 5% to $85.86 per barrel on Friday, their lowest since Aug",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "World oil market to see smaller surplus in 2027, IEA says",
+      "url": "https://www.brecorder.com/news/40453173/world-oil-market-to-see-smaller-surplus-in-2027-iea-says",
+      "published": "2026-12-11T15:08:26+05:00",
+      "summary": "LONDON: The world oil market is likely to see a smaller surplus in 2027 than previously thought, the International Energy Agency said on Friday, as the Iran war and Ukraine conflict hamper the supply outlook while demand expands.\nGlobal supply will exceed demand by 2.5 million barrels per day in 2027, the IEA said in a monthly report, versus a surplus of 3.8 million bpd previously expected. A surp",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Pakistan’s banknote paper maker SPL to supply polymer substrate",
+      "url": "https://www.brecorder.com/news/40453172/pakistans-banknote-paper-maker-spl-to-supply-polymer-substrate",
+      "published": "2026-12-11T15:02:22+05:00",
+      "summary": "Security Papers Limited (SPL), which makes banknote paper and other security documents, will now also supply polymer substrate to Pakistan Security Printing Corporation (PSPC), in addition to banknote paper, after its board approved an addendum to the trade agreement between the two companies.\n“The Board of Directors of SPL, in its meeting held on 11 December 2026, has approved the Addendum to the",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "MEBL",
+      "title": "MEBL Stock Discussion and Investor Sentiment - Meezan Bank Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwcDk5OF9fVXBOSXBCakpISDRweGJuNGNTVjBYWGgxbk80aUlZTlNpMS1FbDRKSnMxZC1mTTV2ZnMwNGNSWjJYWFlybHZ3MnYyM1pjM245M3F6ZWpH?oc=5",
+      "published": "2026-12-11T14:45:23+00:00",
+      "summary": "MEBL Stock Discussion and Investor Sentiment - Meezan Bank Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Pakistan, US discuss trade, security and regional issues during political consultations",
+      "url": "https://www.brecorder.com/news/40453171/pakistan-us-discuss-trade-security-and-regional-issues-during-political-consultations",
+      "published": "2026-12-11T14:22:47+05:00",
+      "summary": "Pakistan and the United States discussed bilateral trade, investment, security cooperation and regional developments during political consultations held in Islamabad, with both sides expressing support for a broad-based and mutually beneficial partnership.\nThe Pakistan-US Bilateral Political Consultations (BPC) were held at the Ministry of Foreign Affairs, with Pakistan’s delegation led by Foreign",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
+      "url": "https://www.brecorder.com/news/40453170/israels-new-leader-offers-trump-openings-on-gaza-iran-diplomacy",
+      "published": "2026-12-11T14:12:30+05:00",
+      "summary": "WASHINGTON: With Gadi Eisenkot’s ouster of Benjamin Netanyahu as Israel’s prime minister, US President Donald Trump has lost a close personal ally but may have gained a more cooperative partner on some of ​the Middle East’s toughest issues, from Gaza to Iran.\nEisenkot, a former Israeli military chief of staff, became prime minister on Thursday, winning parliamentary approval for a fragile minority",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "PRL",
+      "title": "PRL Stock Discussion and Investor Sentiment - Pakistan Refinery Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yZlZiRGlyX1REejgzZ3FLclF6aU1EeHY2VVVtVVhVRGMwWHVacnk1QW9XcFQxWXZSUGwxcTBMd0Z2TUNDT0piMlNycE5NZTk5ZzRCX2plX3lVazA?oc=5",
+      "published": "2026-12-11T14:08:19+00:00",
+      "summary": "PRL Stock Discussion and Investor Sentiment - Pakistan Refinery Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Women's World Cup draw brings Brazil's home dream into focus",
+      "url": "https://www.brecorder.com/news/40453169/womens-world-cup-draw-brings-brazils-home-dream-into-focus",
+      "published": "2026-12-11T14:02:45+05:00",
+      "summary": "RIO DE JANEIRO, Dec 10 (Reuters) - Twelve years after suffering the worst humiliation in its football history, Brazil will learn on Friday the path its women’s team must take to finally win ​a world title on home soil next year.\nThe record five-times men’s world champions ‌twice disappointed their passionate fans as World Cup hosts. In 1950, they lost the final to Uruguay, and in 2014 Germany crus",
+      "source": "Business Recorder"
+    },
+    {
+      "symbol": "PIBTL",
+      "title": "PIBTL Company Profile - Pakistan International Bulk Terminal Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNZVZscDFRTFdtSWlrNHl4LWV3ZUVRbFVCSWRqUllVUlJuVjM0N1h0SE5lUXpMQVUxRG1jTnd6bUY4NEdjUElSVVlvVktzblpNb19rQTlDSkFlZw?oc=5",
+      "published": "2026-12-11T13:44:59+00:00",
+      "summary": "PIBTL Company Profile - Pakistan International Bulk Terminal Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "SAZEW",
+      "title": "SAZEW Stock Discussion and Investor Sentiment - Sazgar Engineering Works Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCWEg2QjRKeTlQczBSRjc3Y0l2ZWVBRTgwMUE5S2Q1cDlONXlRZ1JMZ0JzNjg5NzJONURKemtseFBaUzFCckdxdzF2RFYzcm1tQndjczNIRDF0cGVmUEE?oc=5",
+      "published": "2026-12-11T13:09:20+00:00",
+      "summary": "SAZEW Stock Discussion and Investor Sentiment - Sazgar Engineering Works Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "OGDC",
+      "title": "OGDC Share Price Today - Oil and Gas Development Company Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uenBldElkOUE2b2VKRWFWaER1bS1IeHRKYURFdzA4a2R4NS1XWW9XNW1fVmVlbFFZNl83R0tVRm8yNWZKVGc4Q3pjZUFlZG1iM0M5Q3lR?oc=5",
+      "published": "2026-12-11T12:23:49+00:00",
+      "summary": "OGDC Share Price Today - Oil and Gas Development Company Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "PPL",
+      "title": "PPL Share Price Today - Pakistan Petroleum Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43VWdlREc5R2hyanZjOWo5V2pzR2l6bU9ZZlpPQ2d4YnBQdkY5NzFqd0g0WkdaVUc5b0wwcE03bDNibU5NV2c3Q0FrclZCamNsSWZwRg?oc=5",
+      "published": "2026-12-11T12:13:00+00:00",
+      "summary": "PPL Share Price Today - Pakistan Petroleum Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "FABL",
+      "title": "FABL Stock Discussion and Investor Sentiment - Faysal Bank Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1paldvTU1seVpKMUZMdTdJTGJsOWNZUUdONnk4bWtEa1dhRmw2eGV1Y2J0LW1tQURKYTgtZGVjMUxXVUJaaXpYSHo3TlJCa3FnM1Q3Q29KZ0QzQkRu?oc=5",
+      "published": "2026-12-11T12:11:00+00:00",
+      "summary": "FABL Stock Discussion and Investor Sentiment - Faysal Bank Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "_macro",
+      "title": "PM Shehbaz cancels LPG bidding over violation of directives on open auction",
+      "url": "https://www.dawn.com/news/2050534/pm-shehbaz-cancels-lpg-bidding-over-violation-of-directives-on-open-auction",
+      "published": "2026-12-11T12:07:42+05:00",
+      "summary": "Prime Minister Shehbaz Sharif on Friday ordered the cancellation of a scheduled bidding process for liquefied petroleum gas (LPG) after taking notice of a violation of his directives regarding the auction.\nAccording to a statement issued by the Prime Minister’s Office (PMO), the bidding process scheduled for Friday (today) was cancelled on the prime minister’s instructions.\nThe prime minister had ",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "SYS",
+      "title": "SYS Stock Discussion and Investor Sentiment - Systems Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FQnNWY1paLVV2TDdFblFZc09yel9heUN3TWJyOF9zbmZUMUkyYlR0cWo3R2hHMEh3YjVhSGFqYzNGeWJrU3Y2b2hsbGpoclp6aFdET1lOSk02M2c?oc=5",
+      "published": "2026-12-11T11:13:04+00:00",
+      "summary": "SYS Stock Discussion and Investor Sentiment - Systems Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "ATRL",
+      "title": "ATRL Share Price Today - Attock Refinery Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96MnZDUnpReXNpT1U1c1ptRjlNV3lIRTdBckZ6d1Q5VVN4Sl9jeUdZaDZqcHRWak1tREpUaVpjM0g3d0JZNjRJUHphX0gzYjByQklKZ0Vn?oc=5",
+      "published": "2026-12-11T10:56:35+00:00",
+      "summary": "ATRL Share Price Today - Attock Refinery Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "OGDC",
+      "title": "Oil and Gas Development Company Ltd Files Draft Minutes of 29th AGM Held in Islamabad - kalkine.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUmlqY0pIVVo3ZFBnZWdoUlFpbHg1U2RmOHB4S0tJcUlNOWFpVnVVRGRfQk5uMWRfUzNNUEhrdVdZUGMxZWdLU295RnpGWmpOUEdrRlhGcGNjZDZYbFZSR2owRzB1aG9xMEZtX2xjUWtsVXpDS0cyOWhiUXBGNW9NVHFkMWd3Ylk3VXpaWDM1ZnROX0JlT1NyUjJXYUpMSEp6WE9TaXFVcndRZWdSRTM3QlI4WGV1LUtnX0J6ZTlrV3pOeDhJ?oc=5",
+      "published": "2026-12-11T10:49:00+00:00",
+      "summary": "Oil and Gas Development Company Ltd Files Draft Minutes of 29th AGM Held in Islamabad&nbsp;&nbsp;kalkine.co.uk",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "KEL",
+      "title": "K-Electric reports board meeting on matters other than financial results - Investify",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtVVdlenhHVnQ1X3JLaDJ2RkY1YXZzTHkwNG14RThOMzFUUEpRXzF1VmQ0b3VaRW9kVXRpbTNkMURER3ZmcFVYdHlpZXFLendpN0pwUG4xQTZNcDdKY2ZkLXJxWmkzTFBmSURQX3FB?oc=5",
+      "published": "2026-12-11T10:43:00+00:00",
+      "summary": "K-Electric reports board meeting on matters other than financial results&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "KEL",
+      "title": "K-Electric transformer fault disrupts water supply in several Karachi areas - ARYnews.tv",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkljN2ZlU0J3YXh6M2xjd2F0bkYxU0ozdVJkY2ZfVmZlNjd2Q0padmQ2YlhQU3RmaEc0QzVvdFNINmZPWjhQdldUNGswMzZfckVxd3V2RGV0czh5UjFHOTdZYndvc0N2NHRndlRWbkducU5JbHpROFpFRUs1MmdvSUctMGpvVDR2LTFMOHQ3clA2V2x0QWJod0xB?oc=5",
+      "published": "2026-12-11T10:32:49+00:00",
+      "summary": "K-Electric transformer fault disrupts water supply in several Karachi areas&nbsp;&nbsp;ARYnews.tv",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "AIRLINK",
+      "title": "AIRLINK Stock Discussion and Investor Sentiment - Air Link Communication Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ZHlhOE9nNGtxQXZvX1lYRXFOUEcxRkRtTkRiSXoydUtRRFdVenFlNmxCblRfMDlFNTJLQ2lkNU5FNFlsVWJ6bW9HeDhfYjlUTFpfN0sxcEloZC1BQjU5SA?oc=5",
+      "published": "2026-12-11T08:44:46+00:00",
+      "summary": "AIRLINK Stock Discussion and Investor Sentiment - Air Link Communication Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "ENGROH",
+      "title": "ENGROH Financial Results & Fundamentals - Engro Holdings Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Ud3VwR0lNQ3AzTEs1RzE5WVBTdmtvclNVY29rc0NqZWhEcFZFbzk1cVZ2SFFWTzlmc3JzTXFHMTRVZkM5VXBEemhKZG9XNDJMODZaWWVEVkM3dFdqNUNVNUpR?oc=5",
+      "published": "2026-12-11T08:18:21+00:00",
+      "summary": "ENGROH Financial Results & Fundamentals - Engro Holdings Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "_macro",
+      "title": "NA calls for relief to sugarcane growers",
+      "url": "https://www.dawn.com/news/2050491/na-calls-for-relief-to-sugarcane-growers",
+      "published": "2026-12-11T08:12:56+05:00",
+      "summary": "PPP Whip Naveed Qamar (right) speaks to Opposition Leader Mahmood Achakzai and PTI Whip Amir Dogar.—FB/NA of Pakistan\n    \n• PTI urges govt to take up expats’ visa issue with UAE • Demands release of detained workers\nISLAMABAD: The government on Thurs­day acknowledged the need for a comprehensive agriculture policy to protect growers from exploitation by sugar mill owners and ensure they receive f",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Lone bid received for Guddu plant’s revival",
+      "url": "https://www.dawn.com/news/2050461/lone-bid-received-for-guddu-plants-revival",
+      "published": "2026-12-11T07:36:50+05:00",
+      "summary": "ISLAMABAD: The state-owned Cen­tral Power Generation Company Ltd (CPGCL) on Thursday received a single bid from a consortium led by Chinese Harbin Electric for the rehabilitation of the Guddu 747-megawatt project, which has been under partial forced outage for well over four years, incurring an annual impact of about Rs116 billion on consumers in FY25.\nCPGCL, generally known as Genco-2, invited a ",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Equities lose 1,374 points on profit-taking",
+      "url": "https://www.dawn.com/news/2050455/equities-lose-1374-points-on-profit-taking",
+      "published": "2026-12-11T07:32:14+05:00",
+      "summary": "KARACHI: In an extension of overnight mild recovery, the Pakistan Stock Exchange (PSX) opened higher on Thursday but later came under strong selling pressure, led by the banking sector, dragging the benchmark lower.\nTopline Securities Ltd noted that the benchmark KSE-100 index fell 1,373.92 points, or 0.80 per cent, to close at 170,560.77. After reaching an intraday high of 172,344.58, the index r",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "PRL",
+      "title": "PRL Share Price Today - Pakistan Refinery Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfeWRzYXEtbG1LVVlqaC1zVjlCNUJpcm9oZGZHMjMyZmp2cTkxU29PTTNxdHJvc0UwWC1tc3djdjQwQ3VDUjhQTzEyOWZ1ZFRHendzNg?oc=5",
+      "published": "2026-12-11T07:31:35+00:00",
+      "summary": "PRL Share Price Today - Pakistan Refinery Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Senate panel calls for uniform sales tax rates across provinces",
+      "url": "https://www.dawn.com/news/2050493/senate-panel-calls-for-uniform-sales-tax-rates-across-provinces",
+      "published": "2026-12-11T07:31:29+05:00",
+      "summary": "• Three-member subcommittee formed to examine FBR-related matters • Langrial says uniform sales taxreturn form being finalised• SBP, NCCIA brief panel on transactions linked to online betting, gambling\nISLAMABAD: A parliamentary panel on Thursday called for the harmonisation of sales tax rates and procedures across provinces to facilitate busines­ses and ensure consistency in tax administration.\nT",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Karachi Chamber of Commerce and Industry seeks restoration of Green Channel",
+      "url": "https://www.dawn.com/news/2050512/karachi-chamber-of-commerce-and-industry-seeks-restoration-of-green-channel",
+      "published": "2026-12-11T07:30:45+05:00",
+      "summary": "",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Aurangzeb says Pakistan close to tariff, trade agreement with US",
+      "url": "https://www.dawn.com/news/2050511/aurangzeb-says-pakistan-close-to-tariff-trade-agreement-with-us",
+      "published": "2026-12-11T07:21:08+05:00",
+      "summary": "",
+      "source": "Dawn Business"
     },
     {
       "symbol": "GAL",
       "title": "GAL Share Price Today - Ghandhara Automobiles Ltd - Investify",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhUGdERGNJSnRSU0Z6d2U4ZGVPemlXQk00SWkzdEpLUGs2LWNVOHNWanNaSUhnclRvekZyeUluOVpzeVlXSkVxSU9lY1hIMzZBelg0NA?oc=5",
-      "published": "2026-12-10T02:07:43+00:00",
+      "published": "2026-12-11T07:19:32+00:00",
       "summary": "GAL Share Price Today - Ghandhara Automobiles Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
-      "symbol": "PSO",
-      "title": "PSO Financial Results & Fundamentals - Pakistan State Oil Company Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zTUthUmdFWlJqdmNKOHZKXzNYQ1ZHX1Rjam5aYWRiZzN1dlB3QWp4UXFsZ0RXTURqMENsT2NmS0NqQkZadWVuQVg0ampndnd2c1JRdlViVW1Od0xHdnc?oc=5",
-      "published": "2026-12-10T00:33:21+00:00",
-      "summary": "PSO Financial Results & Fundamentals - Pakistan State Oil Company Ltd&nbsp;&nbsp;Investify",
+      "symbol": "_macro",
+      "title": "Trump says will extend China trade truce",
+      "url": "https://www.dawn.com/news/2050460/trump-says-will-extend-china-trade-truce",
+      "published": "2026-12-11T05:51:02+05:00",
+      "summary": "WASHINGTON: US President Donald Trump said on Thursday, ahead of his expected meeting with Chinese leader Xi Jinping at the G20 summit, that Washington will extend its trade truce with Beijing.\nAsked if both leaders would prolong the pause, which expires January 10, Trump told reporters:  “We’ll extend it, yeah, we’ll do better. They’re going to buy a lot more soybeans and other things.”\nTrump and",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "_macro",
+      "title": "Cane growers demand fair rates",
+      "url": "https://www.dawn.com/news/2050458/cane-growers-demand-fair-rates",
+      "published": "2026-12-11T05:51:02+05:00",
+      "summary": "LAHORE: Farmers have expressed concern over sugarcane prices, saying delays in crushing are af­­fecting the wheat sowing.\nThe issue was raised during a meeting on Thu­rsday where a delegation led by Pakistan Kissan Ittehad President Khalid Mahmood Khokhar called on Agriculture Minister Ashiq Kirmani. Agricul­ture Secretary Shakeel Ahmed Mian and other officers were also present.\nThe delegation app",
+      "source": "Dawn Business"
+    },
+    {
+      "symbol": "SLGL",
+      "title": "SLGL Technical Analysis - Secure Logistics-Trax Group Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DMEFIXzB0NTVBX19nQkJpeVJDV1Y3SU83SU9EZnlDVm1MRlk4OUhXbFY0SGtmNHN1MHY5TmJhelJjWHZGbmNMTXBVM1VwTXlXbzZqWGdWYUR3LTFR?oc=5",
+      "published": "2026-12-11T05:43:07+00:00",
+      "summary": "SLGL Technical Analysis - Secure Logistics-Trax Group Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
-      "symbol": "FFL",
-      "title": "Fauji Foods Ltd Stock Price Today | FAUJ/PKR Live Chart & News - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nM01RcE9KWmFOV2FlaHBoZ2Zyc1BEY1BzV3pTQXdNV2xQZGgtVXAteTl5Z3VTbmh5OVAzbGVCMHFpdk9SUUN5ZURpTjlHSkY0T1oxZW5FQ0dhVlNJSUw0aw?oc=5",
-      "published": "2026-12-10T00:22:50+00:00",
-      "summary": "Fauji Foods Ltd Stock Price Today | FAUJ/PKR Live Chart & News&nbsp;&nbsp;Traders Union",
+      "symbol": "GHNI",
+      "title": "GHNI Share Price Today - Ghandhara Industries Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xWkRUbGRpYWMtaURBMi14TDRlSDhWUXB3cUdMZnhBTXdUUjZXSGtFVkRJMHFGaU1ETHFEOUV4ZHNmY0IxTVJ2RU1IN2RUajBQSi1Rc0N3?oc=5",
+      "published": "2026-12-11T05:05:17+00:00",
+      "summary": "GHNI Share Price Today - Ghandhara Industries Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "SYS",
+      "title": "SYS Financial Results & Fundamentals - Systems Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DN042UFpoZTBPRmJFWE9qcHZjQjZWamlZLXVuYkhLbXNoRDRoT2hhZldwY1F5V1k4SWVGS0Q2T0ZYSFRDcjlINTc2UFgxNkNrdjN4SU9BMlM5WW1zelE?oc=5",
+      "published": "2026-12-11T04:46:40+00:00",
+      "summary": "SYS Financial Results & Fundamentals - Systems Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "HUBC",
+      "title": "HUBC Stock Discussion and Investor Sentiment - Hub Power Company Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TZTB3YTVxb1drNVJUYUlOb19QaE9ocUg5OXR5Tk1zWnVlZzJBcVV5VHhxMzhGT2lQNTRaSkUxRVplZC1hNlhZMnZVWDFQM2tJRXJ1bmtnSjlCSUpP?oc=5",
+      "published": "2026-12-11T04:33:26+00:00",
+      "summary": "HUBC Stock Discussion and Investor Sentiment - Hub Power Company Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "FABL",
+      "title": "Faysal Bank board approves budget for 2027 - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BRDJBeHI5OXdVNTlOZi1aOFl2RDU4bzNqczhPLV9fNFYxcFZlOWVHZ3oxZXdKSnRLTUllcWhOamUzQkh0S0kyd0E5dDVYQmRIdlR1V2xuQXhIU2VCcXJVaVFsX0VvZThnSXc?oc=5",
+      "published": "2026-12-11T03:49:00+00:00",
+      "summary": "Faysal Bank board approves budget for 2027&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "CPHL",
+      "title": "CPHL Share Price Today - Citi Pharma Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNUENCWV9ndkJSSlRjUTlSLXZncW1XRi1Wd0dPczFSWFI5eHJQbmdmdXE2V2xJZDE1dEFReWI1bjEyN1o4SktZeWN1aWl6cGZWcDRoTTh3?oc=5",
+      "published": "2026-12-11T03:12:05+00:00",
+      "summary": "CPHL Share Price Today - Citi Pharma Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
       "symbol": "SAZEW",
-      "title": "Sazgar Engineering Works Ltd Stock Price Today | SAZG/PKR Live Chart & News - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84RGRYQnc2d0xyQmZVOTNTRlR5eUNMcUs0WjVCOUJ0OWRyZG1wd1U1dnFFbzl6VnE0UTFCbE92ZjFsY3Rqa1M4RXZ0VC0xNl9zV3A2eXppLUZRUENJeEY2aw?oc=5",
-      "published": "2026-12-10T00:18:53+00:00",
-      "summary": "Sazgar Engineering Works Ltd Stock Price Today | SAZG/PKR Live Chart & News&nbsp;&nbsp;Traders Union",
+      "title": "SAZEW Financial Results & Fundamentals - Sazgar Engineering Works Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1odWFuelJ3R3FnT1BMTjVRUWdUZnlLX1A5U0s1X0lKOVQ4NWpaOFpvWU5GcGVDWC1Qa3JUQVZpWTN0a01TdmZFNUIwa3dLR0JUd0NxenVKenZHdlJtUjFHOA?oc=5",
+      "published": "2026-12-11T02:19:27+00:00",
+      "summary": "SAZEW Financial Results & Fundamentals - Sazgar Engineering Works Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
-      "symbol": "SYM",
-      "title": "SYM Company Profile - Symmetry Group Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ldHBFQlpnQVZfNUVyUTBWZGxpaUFDcVRidm96aDJvdHA3bDh4b2ZQbjFlYmhNaHlBcjl3V0tvWGJHTTYwVXVqNHdEaEZTTUk5eUZpX2Jvcw?oc=5",
-      "published": "2026-12-09T23:56:32+00:00",
-      "summary": "SYM Company Profile - Symmetry Group Ltd&nbsp;&nbsp;Investify",
+      "symbol": "OGDC",
+      "title": "OGDC Company Profile - Oil and Gas Development Company Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjaEF6UzhNeXBHX1RSemdqTFVpdmNaMDZZcnJDNXBVNGFMMWx1dW82cy1jUmtrMHNlTlBsVmtHZC1Wa19qZjRrWmdLT1htUDlnNWNvRG5mLXo?oc=5",
+      "published": "2026-12-11T02:11:01+00:00",
+      "summary": "OGDC Company Profile - Oil and Gas Development Company Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "OGDC",
+      "title": "OGDC Technical Analysis - Oil and Gas Development Company Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FUnk0Y2s3eDkzZG81UmVVTXdmVmI4bE9MdmtaaUxqZ3UxZHRJZldDc2tZblFSdm1BRW5Kdi1pOE1IS1I5SHg4cV9oeEJ4dXpXcjNnZG1GUGJ0NzJD?oc=5",
+      "published": "2026-12-11T00:37:40+00:00",
+      "summary": "OGDC Technical Analysis - Oil and Gas Development Company Ltd&nbsp;&nbsp;Investify",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "FCL",
+      "title": "Fast Cables Limited - Business Recorder",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLS3o0aG9YVXEtNVFveGNjM2VvdW9nbGVHZldBbHJSOFlpc240ZW0xZ0pTNl9CQW51Z1p0YlNaRHRKSDlLX3piMTF2c1QyeklT0gFWQVVfeXFMTjRob29SNE5MUnB3djhpNUpQSnhuU2ZkSEl6eW9qbl9yb05rdU1rVEgyUDJzTlhBZDRXMmVtSkt6UGY4LUZaM0pReEpQRXJNcm5Gc2I5R1E?oc=5",
+      "published": "2026-12-11T00:21:32+00:00",
+      "summary": "Fast Cables Limited&nbsp;&nbsp;Business Recorder",
+      "source": "google_news_rss"
+    },
+    {
+      "symbol": "FCL",
+      "title": "Fast Cables Limited - Investify",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XdDd6U0dhTlVpa3lrdER1RjdFM3IzV2o4MXBlNnFJR21uSnN2WVJiWURma3V5Q1laQ19JS1JZMkxWTEMxVlFFdF9xRTdVbjkyTzhhSEdkYlItN1VIMDd2WlEtQXU2T0xRTkJWd2NDYw?oc=5",
+      "published": "2026-12-11T00:21:32+00:00",
+      "summary": "Fast Cables Limited&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
       "symbol": "SYS",
       "title": "SYS Technical Analysis - Systems Ltd - Investify",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JTWt1Q0xIREFTVy00MFBZRWR6TFljWk9zSFNacFg4OF9UVGFBemhYRFBMUE9ES1VndWY1YnFucnRkTmNHaTB2bXFFWmpldjMwcU5IMlRBYUxWSjA?oc=5",
-      "published": "2026-12-09T23:01:56+00:00",
+      "published": "2026-12-10T22:36:08+00:00",
       "summary": "SYS Technical Analysis - Systems Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
-      "symbol": "NRL",
-      "title": "NRL Technical Analysis - National Refinery Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uVjF5X01RVl9TU21yOWt0SDBzTmw3LWwxTm80RnAwVi1MTGM1endLVHBpbngyVWRtSjFKN0xkYm9VQ3BrMUk2REwyQU8tMXNxQWtOMGdPTDV0SXM?oc=5",
-      "published": "2026-12-09T22:48:30+00:00",
-      "summary": "NRL Technical Analysis - National Refinery Ltd&nbsp;&nbsp;Investify",
+      "symbol": "KEL",
+      "title": "Senate committee to summon K-Electric over load shedding and electricity billing issues - Pkrevenue.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aSGJRT1dRdDFOTWdLN29TV3JIZlduVDF5TEJ4OVBoZXRfRVViOE5LMXVkR2E0ZGF1bHc3aWNrZjU5aHI0TDhEQTg2TVpDUEVIVTk2MGNKekRuX0hCMWM2VUp6T3VJZzVnVTBTZUFGMWVHbkIzeFF6SEd3eW1uQU0?oc=5",
+      "published": "2026-12-10T22:35:56+00:00",
+      "summary": "Senate committee to summon K-Electric over load shedding and electricity billing issues&nbsp;&nbsp;Pkrevenue.com",
       "source": "google_news_rss"
     },
     {
-      "symbol": "LUCK",
-      "title": "LUCK Technical Analysis - Lucky Cement Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZUU1JbXhLOEVGMzJ3TVB6YzJRcGttcWk1TXZtMDl4dXZqcWRKRDdraWpldXJiVVg4MXRockJuMG91eERjZzMyczdsRUNtOEhYOTdhblNUUlplTjJu?oc=5",
-      "published": "2026-12-09T21:14:05+00:00",
-      "summary": "LUCK Technical Analysis - Lucky Cement Ltd&nbsp;&nbsp;Investify",
+      "symbol": "MEBL",
+      "title": "MEBL Financial Results & Fundamentals - Meezan Bank Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rMjRHMEQxZVl1MTRudDI4QVhtSUt0UFE1TWxRcExmdThHdU1FUjZkN3NwWE1WaVNEWGMzUjhIQklJbUdyd2VUWC1fVGxxcDF2cUg3WkhUeVpwRUFmQ0VR?oc=5",
+      "published": "2026-12-10T21:23:33+00:00",
+      "summary": "MEBL Financial Results & Fundamentals - Meezan Bank Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     },
     {
-      "symbol": "GHNI",
-      "title": "GHNI Company Announcements - Ghandhara Industries Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5USWdZVlkyWHB5MmxGei1BVFlUWTNHMmpLSVkxV3h6N2RDWFg4LUE2VWUwSFZpY1diZ0J0MlRKOXNqTTRSaDRlTjU4WlVNcVB4cU0xa3pyMDE5dTRRQlNjUw?oc=5",
-      "published": "2026-12-09T21:10:58+00:00",
-      "summary": "GHNI Company Announcements - Ghandhara Industries Ltd&nbsp;&nbsp;Investify",
+      "symbol": "MEBL",
+      "title": "Meezan Bank App Glitch Exposes Private Accounts to Strangers - TechJuice",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1V5c2ZpSHU4bDlqQXVFa1llal8waENaNjAxamdSV0x2YUcxOHZFVEJ3bWFmSlY1VE5MQW14Qk1IR0gxMmxjckZNeEhmWGNsRFlwcnFIZWFGQzdsWmM0bDVVUXB2dmRTMTFVN3dUeHpDdEM2RFEyUFdzTk5kUFpzc2Z1QXZRTzVVamxuSGlCZw?oc=5",
+      "published": "2026-12-10T21:00:43+00:00",
+      "summary": "Meezan Bank App Glitch Exposes Private Accounts to Strangers&nbsp;&nbsp;TechJuice",
       "source": "google_news_rss"
     },
     {
-      "symbol": "PIBTL",
-      "title": "PIBTL Share Price Today - Pakistan International Bulk Terminal Ltd - Investify",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wVThuNlhuNTlEMFBmSzJ0Vndfb3lDTWROZTBPakdSVFlzSXNxS2JoRllGYmhGTHl0MnNpTDVaZUxDNFZLSll4bWxoYzFTQ0lYVk5MVGhfbw?oc=5",
-      "published": "2026-12-09T19:59:11+00:00",
-      "summary": "PIBTL Share Price Today - Pakistan International Bulk Terminal Ltd&nbsp;&nbsp;Investify",
+      "symbol": "HUBC",
+      "title": "HUBC Company Profile - Hub Power Company Ltd - Investify",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12ZFhvMWs1QUNjQmVNNWU5LU5ZaEx3Vk9oaDBVQ2loN1BwM0JfWFNLUVJmU3lXZkVxVDVXZVcwZW9zYjNRSWtsYW10V0lRbUN2MjVTTEhfc28?oc=5",
+      "published": "2026-12-10T20:49:48+00:00",
+      "summary": "HUBC Company Profile - Hub Power Company Ltd&nbsp;&nbsp;Investify",
       "source": "google_news_rss"
     }
   ]
